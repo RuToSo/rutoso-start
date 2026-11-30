@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Adventskalender · RuToSo</title>
+<meta name="description" content="Jeden Tag im Dezember ein Türchen: Rätsel, Himmel und Bräuche aus Deutschland und Schweden.">
+<link rel="canonical" href="https://rutoso.de/Adventskalender/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RuToSo">
+<meta property="og:title" content="Adventskalender">
+<meta property="og:description" content="Jeden Tag im Dezember ein Türchen: Rätsel, Himmel und Bräuche aus Deutschland und Schweden.">
+<meta property="og:url" content="https://rutoso.de/Adventskalender/">
+<meta property="og:image" content="https://rutoso.de/icon-512.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1C5DA6">
+<style>
+:root{--blau:#1C5DA6;--gelb:#F5C330;--grund:#F3F6F9;--flaeche:#fff;--text:#16222E;--leise:#56677A;--linie:#DCE3EA;color-scheme:light;font-family:"Segoe UI",system-ui,Roboto,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--grund:#0E1822;--flaeche:#16232F;--text:#E8EEF4;--leise:#9AABBD;--linie:#263646;color-scheme:dark}}
+body{margin:0;background:var(--grund);color:var(--text);line-height:1.55}
+header{background:var(--blau);color:#fff;border-bottom:6px solid var(--gelb)}
+.kopf{max-width:52rem;margin:0 auto;padding:2.4rem 1.25rem;display:flex;gap:1.2rem;align-items:center}
+.kopf img{width:4.5rem;height:4.5rem;border-radius:1rem}
+h1{margin:0;font-size:clamp(1.8rem,5vw,2.6rem)}
+.kopf p{margin:.3rem 0 0;opacity:.9}
+a.kachel{display:block;background:var(--flaeche);border:1px solid var(--linie);border-radius:1rem;padding:1.3rem;color:inherit;text-decoration:none}
+a.kachel:hover,a.kachel:focus-visible{border-color:var(--blau);outline:none}
+a.kachel h2{margin:0 0 .3rem;font-size:1.15rem}
+a.kachel p{margin:0;color:var(--leise)}
+a.kachel span{display:block;margin-top:.7rem;color:var(--blau);font-weight:600}
+footer{max-width:52rem;margin:0 auto;padding:1rem 1.25rem 2rem;color:var(--leise);font-size:.9rem;display:flex;gap:1.2rem;flex-wrap:wrap}
+footer a{color:inherit}
+</style>
+<style>
+.inhalt{max-width:52rem;margin:0 auto;padding:2rem 1.25rem 3rem}
+.inhalt h2{font-size:1.3rem;margin:2rem 0 .6rem}
+.inhalt p{margin:.4rem 0}
+.liste{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));margin-top:1rem}
+.zurueck{display:inline-block;margin-bottom:1rem;color:var(--blau);font-weight:600;text-decoration:none}
+.karte{background:var(--flaeche);border:1px solid var(--linie);border-radius:1rem;padding:1.3rem;margin-top:1rem}
+.knopf{background:var(--blau);color:#fff;border:1px solid var(--blau);border-radius:.6rem;padding:.5rem .95rem;font:inherit;font-weight:600;cursor:pointer}
+.knopf.leise{background:transparent;color:var(--blau);border-color:var(--linie)}
+.knopf:hover,.knopf:focus-visible{outline:2px solid var(--gelb);outline-offset:1px}
+.knopfreihe{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:1rem}
+.hinweis{color:var(--leise);font-size:.9rem}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:.45rem .4rem;border-bottom:1px solid var(--linie)}
+th{color:var(--leise);font-weight:600;font-size:.9rem}
+td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
+@media (prefers-color-scheme:dark){.knopf.leise{color:#8DB8EA}.zurueck,a.kachel span{color:#8DB8EA}}
+</style>
+<style>
+.kalender{display:grid;grid-template-columns:repeat(auto-fill,minmax(5.2rem,1fr));gap:.6rem;margin-top:1rem}
+.tuer{aspect-ratio:1;border-radius:.8rem;border:1px solid var(--linie);background:var(--flaeche);color:var(--text);font:inherit;font-size:1.6rem;font-weight:700;cursor:pointer;position:relative}
+.tuer:hover,.tuer:focus-visible{border-color:var(--blau);outline:2px solid var(--gelb);outline-offset:1px}
+.tuer.offen{background:var(--blau);color:#fff;border-color:var(--blau)}
+.tuer.lucia{border:2px solid var(--gelb)}
+.tuer.zu{opacity:.55;cursor:default}
+.tuer.heute{box-shadow:0 0 0 3px var(--gelb)}
+.tuer small{position:absolute;left:0;right:0;bottom:.35rem;font-size:.7rem;font-weight:600;opacity:.85}
+.inhalt-tuer{white-space:pre-line}
+.inhalt-tuer:focus{outline:none}
+.inhalt-tuer h2{margin-top:0!important}
+.marke{display:inline-block;font-size:.8rem;font-weight:600;padding:.1rem .55rem;border-radius:99px;background:var(--grund);border:1px solid var(--linie);color:var(--leise);margin-bottom:.4rem}
+.karte.lucia{border-left:6px solid var(--gelb)}
+details{margin-top:.8rem}
+summary{cursor:pointer;color:var(--blau);font-weight:600}
+@media (prefers-color-scheme:dark){summary{color:#8DB8EA}}
+</style>
+</head>
+<body>
+<header><div class="kopf"><img src="/logo.svg" alt=""><div><h1>Adventskalender</h1><p>24 Türchen bis Heiligabend.</p></div></div></header>
+<div class="inhalt">
+  <a class="zurueck" href="/">← Zur Startseite</a>
+  <p data-t="intro">Vom 1. bis 24. Dezember öffnet sich jeden Tag ein Türchen: mal ein Rätsel, mal etwas über den Himmel, mal ein Brauch aus Deutschland oder Schweden. Am 13. Dezember wartet ein Lucia-Extra.</p>
+  <p class="hinweis" id="status" aria-live="polite"></p>
+  <div class="kalender" id="kalender" role="list"></div>
+  <div class="karte inhalt-tuer" id="tuer" hidden tabindex="-1"></div>
+</div>
+<footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-30"> · Stand: 30.11.2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Impressum</a><a href="https://apps.rutoso.de/datenschutz.html">Datenschutz</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Nutzungsbedingungen</a></footer>
+<script>window.TEXTE={"en": {"Adventskalender · RuToSo": "Advent calendar · RuToSo", "Adventskalender": "Advent calendar", "Jeden Tag im Dezember ein Türchen: Rätsel, Himmel und Bräuche aus Deutschland und Schweden.": "A door for every day in December: riddles, the sky and customs from Germany and Sweden.", "24 Türchen bis Heiligabend.": "24 doors until Christmas Eve.", "intro": "From 1 to 24 December a new door opens every day: sometimes a riddle, sometimes something about the sky, sometimes a custom from Germany or Sweden. On 13 December there is a Lucia special.", "Noch {n} Tage bis Heiligabend.": "{n} days to go until Christmas Eve.", "Heute ist Heiligabend – alle Türchen sind offen.": "It’s Christmas Eve – all doors are open.", "Alle Türchen sind offen. Viel Spaß beim Nachlesen!": "All doors are open. Enjoy reading!", "Das erste Türchen öffnet sich am 1. Dezember – in {n} Tagen.": "The first door opens on 1 December – in {n} days.", "zu": "closed", "Morgen öffnet sich das erste Türchen!": "The first door opens tomorrow!", "Morgen ist Heiligabend!": "Tomorrow is Christmas Eve!", "Türchen {n} öffnen": "Open door {n}", "Türchen {n}, noch geschlossen": "Door {n}, still closed", "Geduld! Türchen {n} öffnet sich am {n}. Dezember.": "Patience! Door {n} opens on {n} December.", "Türchen {n} öffnet sich am {n}. Dezember.": "Door {n} opens on {n} December.", "Türchen {n}": "Door {n}", "Rätsel": "Riddle", "Wusstest du?": "Did you know?", "Brauch": "Custom", "Lucia-Extra": "Lucia special", "Lösung zeigen": "Show answer"}, "sv": {"Adventskalender · RuToSo": "Adventskalender · RuToSo", "Adventskalender": "Adventskalender", "Jeden Tag im Dezember ein Türchen: Rätsel, Himmel und Bräuche aus Deutschland und Schweden.": "En lucka för varje dag i december: gåtor, himlen och traditioner från Tyskland och Sverige.", "24 Türchen bis Heiligabend.": "24 luckor fram till julafton.", "intro": "Från 1 till 24 december öppnas en ny lucka varje dag: ibland en gåta, ibland något om himlen, ibland en tradition från Tyskland eller Sverige. Den 13 december väntar ett luciaextra.", "Noch {n} Tage bis Heiligabend.": "{n} dagar kvar till julafton.", "Heute ist Heiligabend – alle Türchen sind offen.": "I dag är det julafton – alla luckor är öppna.", "Alle Türchen sind offen. Viel Spaß beim Nachlesen!": "Alla luckor är öppna. Mycket nöje med läsningen!", "Das erste Türchen öffnet sich am 1. Dezember – in {n} Tagen.": "Första luckan öppnas den 1 december – om {n} dagar.", "zu": "stängd", "Morgen öffnet sich das erste Türchen!": "I morgon öppnas första luckan!", "Morgen ist Heiligabend!": "I morgon är det julafton!", "Türchen {n} öffnen": "Öppna lucka {n}", "Türchen {n}, noch geschlossen": "Lucka {n}, ännu stängd", "Geduld! Türchen {n} öffnet sich am {n}. Dezember.": "Tålamod! Lucka {n} öppnas den {n} december.", "Türchen {n} öffnet sich am {n}. Dezember.": "Lucka {n} öppnas den {n} december.", "Türchen {n}": "Lucka {n}", "Rätsel": "Gåta", "Wusstest du?": "Visste du?", "Brauch": "Tradition", "Lucia-Extra": "Luciaextra", "Lösung zeigen": "Visa svaret"}};</script>
+<script src="/entdecken/sprache.js"></script>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script>
+<script>document.querySelectorAll('.mail').forEach(function(e){var a=e.dataset.u+'@'+e.dataset.d;e.textContent=a;if(e.tagName==='A')e.href='mailto:'+a})</script>
+<script>(function(){var j=new Date().getFullYear();document.querySelectorAll('.jahr').forEach(function(e){e.textContent=j});document.querySelectorAll('.stand').forEach(function(e){if(Date.now()-new Date(e.dataset.datum)>60*864e5)e.hidden=true})})()</script>
+<script>
+(function(){
+  var T=window.t, L=SPRACHE.L;
+  var INHALT={"de": [["raetsel", "Rätsel", "Was wird immer nasser, je mehr es trocknet?", "Ein Handtuch."], ["fakt", "Polarnacht", "Im schwedischen Kiruna bleibt die Sonne um Weihnachten herum rund drei Wochen lang unter dem Horizont. Ganz dunkel ist es trotzdem nicht: Mittags gibt es eine blaue Dämmerung, und mit etwas Glück tanzen Polarlichter.", null], ["fakt", "Nah dran", "Mitten im Winter ist die Erde der Sonne am nächsten: Anfang Januar sind es nur rund 147 Millionen Kilometer, im Juli gut 152 Millionen. Kalt ist es bei uns trotzdem, weil im Winter die Sonnenstrahlen flach einfallen und die Tage kurz sind.", null], ["tradition", "Barbarazweige", "Am 4. Dezember, dem Barbaratag, schneidet man Zweige von Kirschbaum oder Forsythie und stellt sie in eine Vase. Mit etwas Glück blühen sie an Weihnachten – das soll Glück für das neue Jahr bringen.", null], ["raetsel", "Rätsel", "Ich habe Städte, aber keine Häuser. Wälder, aber keine Bäume. Wasser, aber keine Fische. Was bin ich?", "Eine Landkarte."], ["tradition", "Nikolaus", "Der Nikolaustag erinnert an Bischof Nikolaus von Myra, der im 4. Jahrhundert in der heutigen Türkei lebte. Der Legende nach half er heimlich armen Familien – daher die Geschenke in den Stiefeln.", null], ["fakt", "Sechs Arme", "Jede Schneeflocke hat sechs Arme. Das liegt an den Wassermolekülen: Beim Gefrieren ordnen sie sich in einem Sechseck-Gitter an. Wie die Arme genau wachsen, hängt von Temperatur und Feuchte auf dem Weg nach unten ab.", null], ["raetsel", "Rätsel", "Je mehr du davon wegnimmst, desto größer wird es. Was ist das?", "Ein Loch."], ["fakt", "16 Sonnenaufgänge", "Die Raumstation ISS umrundet die Erde etwa alle 90 Minuten. Die Crew erlebt deshalb rund 16 Sonnenaufgänge und 16 Sonnenuntergänge – an jedem einzelnen Tag.", null], ["tradition", "Nobeltag", "Am 10. Dezember, dem Todestag von Alfred Nobel, werden in Stockholm die Nobelpreise überreicht. Nur der Friedensnobelpreis wird am selben Tag in Oslo verliehen.", null], ["raetsel", "Rätsel", "Ich habe viele Zähne, aber beißen kann ich nicht. Was bin ich?", "Ein Kamm."], ["fakt", "Sternschnuppen", "Mitte Dezember sind die Geminiden unterwegs, einer der stärksten Sternschnuppenströme des Jahres. Unter einem richtig dunklen Himmel sind in der Nacht vom 13. auf den 14. über hundert pro Stunde möglich. In der Stadt sind es deutlich weniger.", null], ["lucia", "Sankta Lucia", "Heute ist Luciatag – in Schweden einer der schönsten Tage im Advent. Am frühen Morgen zieht ein Luciazug durch Schulen, Kirchen und Büros: vorne die Lucia im weißen Kleid mit einem Kranz aus Kerzen auf dem Kopf, dahinter Mädchen und Jungen mit Kerzen in der Hand. Gesungen wird das Lied „Sankta Lucia“, dazu gibt es Lussekatter, ein Hefegebäck mit Safran, und Pfefferkuchen.\n\nNach dem alten Kalender war der 13. Dezember die längste Nacht des Jahres. Lucia bringt also das Licht zurück.", null], ["raetsel", "Rätsel", "Ich bin eine Zahl. Nimmst du mich mal mich selbst, kommt 144 heraus. Welche Zahl bin ich?", "12 – ein Dutzend mal ein Dutzend ist ein Gros."], ["fakt", "Schnee auf dem Mars", "Auch auf dem Mars schneit es. Am Südpol fällt dort teils Schnee aus gefrorenem Kohlendioxid – also aus Trockeneis.", null], ["raetsel", "Rätsel", "Es gehört dir, aber andere benutzen es viel öfter als du. Was ist das?", "Dein Name."], ["tradition", "Pepparkakor", "Ein schwedischer Brauch: Leg einen Pfefferkuchen in die flache Hand, wünsch dir etwas und drück mit dem Finger in die Mitte. Zerbricht er in drei Teile, geht der Wunsch in Erfüllung – verraten darf man ihn aber nicht.", null], ["fakt", "Grüße ins All", "Die Raumsonden Voyager 1 und 2 haben je eine vergoldete Schallplatte an Bord. Darauf sind Musik, Geräusche der Erde und Grüße in 55 Sprachen – für den Fall, dass sie irgendwann jemand findet.", null], ["raetsel", "Rätsel", "Ich reise um die ganze Welt und bleibe doch immer in meiner Ecke. Was bin ich?", "Eine Briefmarke."], ["fakt", "Bienen im Winter", "Bienen halten keinen Winterschlaf. Sie sitzen eng als Wintertraube zusammen und erzeugen Wärme, indem sie ihre Flugmuskeln zittern lassen. Im Inneren der Traube bleibt es so auch bei Frost über 20 Grad warm.", null], ["fakt", "Kürzester Tag", "Heute oder morgen ist Wintersonnenwende, der kürzeste Tag des Jahres. Im Siegerland ist die Sonne nur rund acht Stunden zu sehen, in Stockholm gut sechs – und ab jetzt werden die Tage wieder länger.", null], ["raetsel", "Rätsel", "Was geht hinauf und hinunter, bewegt sich aber nicht vom Fleck?", "Eine Treppe."], ["tradition", "Weihnachten in Schweden", "In Schweden wird am 24. Dezember gefeiert, dem „dopparedagen“. Um 15 Uhr sitzen viele Familien seit 1960 vor dem Fernseher: Dann läuft „Kalle Anka och hans vänner önskar god jul“, eine Sammlung alter Disney-Zeichentrickfilme. Danach gibt es das Julbord mit Schinken, Köttbullar und Hering.", null], ["fakt", "Frohe Weihnachten!", "Schau heute Abend mal in den Himmel. Das Licht des Polarsterns, das dich heute erreicht, ist vor rund 430 Jahren losgeflogen. Frohe Weihnachten und danke, dass du hier vorbeischaust!", null]], "en": [["raetsel", "Riddle", "What gets wetter the more it dries?", "A towel."], ["fakt", "Polar night", "In Kiruna in Sweden, the sun stays below the horizon for about three weeks around Christmas. It isn’t completely dark, though: at midday there is a blue twilight, and with a bit of luck the northern lights dance.", null], ["fakt", "Close by", "In the middle of winter, Earth is closest to the Sun: in early January it is only about 147 million kilometres away, in July just over 152 million. It is still cold here because in winter the sunlight arrives at a low angle and the days are short.", null], ["tradition", "Barbara branches", "On 4 December, St Barbara’s Day, people in Germany cut branches from a cherry tree or forsythia and put them in a vase. With a bit of luck they bloom at Christmas – said to bring luck for the new year.", null], ["raetsel", "Riddle", "I have cities, but no houses. Forests, but no trees. Water, but no fish. What am I?", "A map."], ["tradition", "St Nicholas", "St Nicholas’ Day remembers Bishop Nicholas of Myra, who lived in the 4th century in what is now Turkey. Legend says he secretly helped poor families – which is why children in Germany find presents in their boots on 6 December.", null], ["fakt", "Six arms", "Every snowflake has six arms. That’s down to the water molecules: when they freeze, they arrange themselves in a hexagonal lattice. Exactly how the arms grow depends on the temperature and humidity on the way down.", null], ["raetsel", "Riddle", "The more you take away from it, the bigger it gets. What is it?", "A hole."], ["fakt", "16 sunrises", "The International Space Station circles Earth about every 90 minutes. The crew therefore sees around 16 sunrises and 16 sunsets – every single day.", null], ["tradition", "Nobel Day", "On 10 December, the anniversary of Alfred Nobel’s death, the Nobel Prizes are presented in Stockholm. Only the Nobel Peace Prize is awarded on the same day in Oslo.", null], ["raetsel", "Riddle", "I have lots of teeth, but I can’t bite. What am I?", "A comb."], ["fakt", "Shooting stars", "In mid-December the Geminids are active, one of the strongest meteor showers of the year. Under a really dark sky, more than a hundred an hour are possible on the night of the 13th to the 14th. In a city you will see far fewer.", null], ["lucia", "Saint Lucia", "Today is Lucia Day – in Sweden one of the loveliest days of Advent. Early in the morning a Lucia procession moves through schools, churches and offices: at the front Lucia in a white dress with a crown of candles on her head, behind her girls and boys carrying candles. They sing the song “Sankta Lucia”, and there are lussekatter, saffron buns, and gingerbread.\n\nIn the old calendar, 13 December was the longest night of the year. So Lucia brings the light back.", null], ["raetsel", "Riddle", "I am a number. Multiply me by myself and you get 144. Which number am I?", "12 – a dozen dozens is a gross."], ["fakt", "Snow on Mars", "It snows on Mars too. At its south pole, some of the snow is made of frozen carbon dioxide – in other words, dry ice.", null], ["raetsel", "Riddle", "It belongs to you, but other people use it far more often than you do. What is it?", "Your name."], ["tradition", "Pepparkakor", "A Swedish custom: put a gingerbread biscuit in the palm of your hand, make a wish and press the middle with your finger. If it breaks into three pieces, your wish will come true – but you mustn’t tell anyone.", null], ["fakt", "Greetings to space", "The Voyager 1 and 2 space probes each carry a gold-plated record. It holds music, sounds of Earth and greetings in 55 languages – in case someone finds it one day.", null], ["raetsel", "Riddle", "I travel all around the world, yet I always stay in my corner. What am I?", "A stamp."], ["fakt", "Bees in winter", "Bees don’t hibernate. They huddle together in a winter cluster and make heat by shivering their flight muscles. That keeps the inside of the cluster above 20 degrees, even when it’s freezing outside.", null], ["fakt", "Shortest day", "Today or tomorrow is the winter solstice, the shortest day of the year. In the Siegerland region of Germany the sun is up for only about eight hours, in Stockholm just over six – and from now on the days get longer again.", null], ["raetsel", "Riddle", "What goes up and down but never moves from its spot?", "A staircase."], ["tradition", "Christmas in Sweden", "In Sweden, Christmas is celebrated on 24 December, “dopparedagen”. At 3 pm many families have been sitting in front of the TV since 1960: that’s when “Kalle Anka och hans vänner önskar god jul” is on, a collection of old Disney cartoons. Afterwards comes the julbord with ham, meatballs and herring.", null], ["fakt", "Merry Christmas!", "Take a look at the sky tonight. The light from the North Star reaching you today set off around 430 years ago. Merry Christmas, and thanks for stopping by!", null]], "sv": [["raetsel", "Gåta", "Vad blir blötare ju mer det torkar?", "En handduk."], ["fakt", "Polarnatt", "I Kiruna stannar solen under horisonten i ungefär tre veckor runt jul. Helt mörkt är det ändå inte: mitt på dagen blir det blå skymning, och med lite tur dansar norrskenet.", null], ["fakt", "Nära", "Mitt i vintern är jorden närmast solen: i början av januari är avståndet bara cirka 147 miljoner kilometer, i juli drygt 152 miljoner. Kallt är det ändå, eftersom solljuset på vintern faller in snett och dagarna är korta.", null], ["tradition", "Barbarakvistar", "Den 4 december, Barbaradagen, klipper man i Tyskland kvistar från körsbärsträd eller forsythia och ställer dem i en vas. Med lite tur blommar de till jul – det sägs ge lycka inför det nya året.", null], ["raetsel", "Gåta", "Jag har städer men inga hus. Skogar men inga träd. Vatten men inga fiskar. Vad är jag?", "En karta."], ["tradition", "Sankt Nikolaus", "Den 6 december firas i Tyskland Sankt Nikolaus, biskop Nikolaus av Myra, som levde på 300-talet i dagens Turkiet. Enligt legenden hjälpte han i hemlighet fattiga familjer – därför hittar tyska barn presenter i sina stövlar.", null], ["fakt", "Sex armar", "Varje snöflinga har sex armar. Det beror på vattenmolekylerna: när de fryser ordnar de sig i ett sexkantigt gitter. Exakt hur armarna växer beror på temperatur och fukt på vägen ner.", null], ["raetsel", "Gåta", "Ju mer du tar bort från den, desto större blir den. Vad är det?", "Ett hål."], ["fakt", "16 soluppgångar", "Rymdstationen ISS varvar jorden ungefär var 90:e minut. Besättningen ser därför cirka 16 soluppgångar och 16 solnedgångar – varenda dag.", null], ["tradition", "Nobeldagen", "Den 10 december, på Alfred Nobels dödsdag, delas Nobelprisen ut i Stockholm. Bara Nobels fredspris delas ut samma dag i Oslo.", null], ["raetsel", "Gåta", "Jag har många tänder men kan inte bita. Vad är jag?", "En kam."], ["fakt", "Stjärnfall", "I mitten av december syns Geminiderna, en av årets starkaste meteorskurar. Under en riktigt mörk himmel kan man se över hundra i timmen natten mellan den 13 och 14. I staden blir det betydligt färre.", null], ["lucia", "Sankta Lucia", "I dag är det luciadagen! Tidigt på morgonen går luciatåget genom skolor, kyrkor och kontor: först Lucia i vit klänning med en krona av ljus på huvudet, efter henne tärnor, stjärngossar och tomtar med ljus i händerna. Man sjunger ”Sankta Lucia”, och till det blir det lussekatter och pepparkakor.\n\nEnligt den gamla kalendern var den 13 december årets längsta natt. Lucia för alltså tillbaka ljuset. God lucia!", null], ["raetsel", "Gåta", "Jag är ett tal. Tar du mig gånger mig själv blir det 144. Vilket tal är jag?", "12 – ett dussin dussin är ett gross."], ["fakt", "Snö på Mars", "Det snöar på Mars också. Vid sydpolen faller en del av snön som fruset koldioxid – alltså torris.", null], ["raetsel", "Gåta", "Den tillhör dig, men andra använder den mycket oftare än du. Vad är det?", "Ditt namn."], ["tradition", "Pepparkakor", "Du känner säkert till det: lägg en pepparkaka i handflatan, önska dig något och tryck med fingret mitt på. Går den i tre delar slår önskan in – men du får inte berätta vad du önskade.", null], ["fakt", "Hälsningar till rymden", "Rymdsonderna Voyager 1 och 2 har var sin guldpläterad skiva ombord. På den finns musik, ljud från jorden och hälsningar på 55 språk – ifall någon hittar den en dag.", null], ["raetsel", "Gåta", "Jag reser jorden runt men stannar alltid i mitt hörn. Vad är jag?", "Ett frimärke."], ["fakt", "Bin på vintern", "Bin går inte i ide. De sitter tätt ihop i ett vinterklot och skapar värme genom att darra med flygmusklerna. Så håller sig klotets inre över 20 grader även när det är minusgrader ute.", null], ["fakt", "Kortaste dagen", "I dag eller i morgon är det vintersolstånd, årets kortaste dag. I Stockholm är solen uppe drygt sex timmar, i Siegerland i Tyskland ungefär åtta – och från och med nu blir dagarna längre igen.", null], ["raetsel", "Gåta", "Vad går upp och ner men rör sig aldrig från stället?", "En trappa."], ["tradition", "Jul i Tyskland", "I Tyskland öppnas julklapparna också på julafton, men ofta först efter kvällsmaten. Många går i kyrkan på eftermiddagen, och på bordet står gärna potatissallad med korv – enkelt, så att man hinner fira. Den stora festmåltiden kommer ofta först på juldagen.", null], ["fakt", "God jul!", "Titta upp mot himlen i kväll. Ljuset från Polstjärnan som når dig i dag gav sig av för ungefär 430 år sedan. God jul, och tack för att du tittar förbi!", null]]};
+  var ORDNUNG=[7, 15, 2, 21, 11, 4, 18, 9, 24, 13, 1, 16, 6, 20, 10, 3, 23, 12, 5, 17, 22, 8, 14, 19];
+  var ART={raetsel:'Rätsel',fakt:'Wusstest du?',tradition:'Brauch',lucia:'Lucia-Extra'};
+  var jetzt=new Date(), m=jetzt.getMonth(), tag=jetzt.getDate();
+  // Offen: im Dezember bis zum heutigen Tag, vom 25.12. bis 6.1. alles
+  function offen(n){return m===11?n<=tag:(m===0&&tag<=6)}
+  function bisDezember(){var j=jetzt.getFullYear();var d=new Date(j,11,1);return Math.ceil((d-new Date(j,m,tag))/864e5)}
+  var status=document.getElementById('status');
+  if(m===11&&tag===23)status.textContent=T('Morgen ist Heiligabend!');
+  else if(m===11&&tag<24)status.textContent=T('Noch {n} Tage bis Heiligabend.',{n:24-tag});
+  else if(m===11&&tag===24)status.textContent=T('Heute ist Heiligabend – alle Türchen sind offen.');
+  else if(m===11||(m===0&&tag<=6))status.textContent=T('Alle Türchen sind offen. Viel Spaß beim Nachlesen!');
+  else status.textContent=bisDezember()===1?T('Morgen öffnet sich das erste Türchen!'):T('Das erste Türchen öffnet sich am 1. Dezember – in {n} Tagen.',{n:bisDezember()});
+  var kal=document.getElementById('kalender'), feld=document.getElementById('tuer');
+  ORDNUNG.forEach(function(n){
+    var b=document.createElement('button'),auf=offen(n),art=INHALT[L][n-1][0];
+    b.className='tuer'+(auf?' offen':' zu')+(art==='lucia'?' lucia':'')+(m===11&&n===tag?' heute':'');
+    b.setAttribute('role','listitem');
+    b.innerHTML=n+(auf?'':'<small>'+T('zu')+'</small>');
+    b.setAttribute('aria-label',auf?T('Türchen {n} öffnen',{n:n}):T('Türchen {n}, noch geschlossen',{n:n}));
+    b.addEventListener('click',function(){zeige(n)});
+    kal.appendChild(b);
+  });
+  function zeige(n){
+    if(!offen(n)){
+      feld.hidden=false;feld.className='karte inhalt-tuer';
+      feld.textContent=m===11?T('Geduld! Türchen {n} öffnet sich am {n}. Dezember.',{n:n}):T('Türchen {n} öffnet sich am {n}. Dezember.',{n:n});
+      return;
+    }
+    var e=INHALT[L][n-1];
+    feld.hidden=false;feld.className='karte inhalt-tuer'+(e[0]==='lucia'?' lucia':'');
+    feld.innerHTML='<span class="marke"></span><h2></h2><p></p>'+(e[3]?'<details><summary></summary><p></p></details>':'');
+    feld.querySelector('.marke').textContent=T('Türchen {n}',{n:n})+' · '+T(ART[e[0]]);
+    feld.querySelector('h2').textContent=e[1];
+    feld.querySelector('p').textContent=e[2];
+    if(e[3]){feld.querySelector('summary').textContent=T('Lösung zeigen');feld.querySelector('details p').textContent=e[3]}
+    feld.focus({preventScroll:true});feld.scrollIntoView({behavior:'smooth',block:'nearest'});
+  }
+  if(m===11&&tag<=24)zeige(tag);
+})();
+</script>
+</body>
+</html>

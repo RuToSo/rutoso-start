@@ -65,6 +65,13 @@ header{position:relative}
 .eintrag p{margin:0}
 .kachel[hidden],.kachel [hidden]{display:none!important}
 </style>
+<style>
+.zeitleiste{list-style:none;padding:0;margin:1rem 0 0;border-left:3px solid var(--linie)}
+.zeitleiste li{position:relative;padding:0 0 1rem 1.2rem}
+.zeitleiste li::before{content:"";position:absolute;left:-.5rem;top:.45rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--blau);border:2px solid var(--grund)}
+.zeitleiste li.frueher::before{background:var(--leise)}
+.zeitleiste time,.zeitleiste .wann{display:block;color:var(--leise);font-size:.9rem;font-weight:600}
+</style>
 </head>
 <body>
 <header><div class="kopf"><img src="/logo.svg" alt=""><div><h1>About me</h1><p>Torbjörn Sonneborn · RuToSo</p></div></div><nav class="sprachen" aria-label="Language"><a href="/ueber.html" hreflang="de" lang="de" title="Deutsch">DE</a><strong title="English">EN</strong><a href="/sv/om.html" hreflang="sv" lang="sv" title="Svenska">SV</a></nav></header>
@@ -89,13 +96,24 @@ header{position:relative}
   </ul>
   <p class="hinweis" style="color:var(--leise);font-size:.9rem">As of November 2026</p>
 
+  <h2>How RuToSo has grown</h2>
+  <ol class="zeitleiste">
+    <li class="frueher"><span class="wann">Earlier</span>The first RuToSo AppStore still distributes the apps via Google Drive.</li>
+    <li><time datetime="2026-11-15">15 Nov 2026</time>A fresh start: rutoso.de and apps.rutoso.de now run on GitHub, along with RuToSo AppStore 2.0.0. The SiegenGreen school project site goes online the same day.</li>
+    <li><time datetime="2026-11-16">16 Nov 2026</time>AppStore 2.1.0: connect as many sources as you like, including private ones.</li>
+    <li><time datetime="2026-11-17">17 Nov 2026</time>Norrsken 1.0.0 is released. rutoso.de gets a news page and is now also available in English and Swedish.</li>
+    <li><time datetime="2026-11-24">24 Nov 2026</time>Discover launches with small projects that run right in the browser.</li>
+    <li><time datetime="2026-11-25">25 Nov 2026</time>Tidkoll 1.0.0 is released.</li>
+    <li><time datetime="2026-11-30">30 Nov 2026</time>Every app shows its checksum and signature, Discover is available in three languages, plus four new pages and the Advent calendar.</li>
+  </ol>
+
   <h2>What I build with</h2>
   <div class="chips"><span>Kotlin</span><span>Jetpack Compose</span><span>Android</span><span>HTML &amp; CSS</span><span>JavaScript</span><span>GitHub Actions</span><span>GitHub Pages</span><span>three.js</span></div>
 
   <h2>Contact</h2>
   <p>The easiest way is an email to <a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a>.</p>
 </div>
-<footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-18"> · Updated: 18 Nov 2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Legal notice</a><a href="https://apps.rutoso.de/datenschutz.html">Privacy</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Terms</a><span>(legal texts in German)</span></footer>
+<footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-30"> · Updated: 30 Nov 2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Legal notice</a><a href="https://apps.rutoso.de/datenschutz.html">Privacy</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Terms</a><span>(legal texts in German)</span></footer>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script>
 <script>document.querySelectorAll('.mail').forEach(function(e){var a=e.dataset.u+'@'+e.dataset.d;e.textContent=a;if(e.tagName==='A')e.href='mailto:'+a})</script>
 <script>(function(){var j=new Date().getFullYear();document.querySelectorAll('.jahr').forEach(function(e){e.textContent=j});document.querySelectorAll('.stand').forEach(function(e){if(Date.now()-new Date(e.dataset.datum)>60*864e5)e.hidden=true})})()</script>

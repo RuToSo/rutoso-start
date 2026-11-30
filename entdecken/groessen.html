@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Größenvergleich · RuToSo</title>
+<meta name="description" content="Vom Proton bis zum Rand des sichtbaren Universums – stufenlos gezoomt, alles im echten Größenverhältnis.">
+<link rel="canonical" href="https://rutoso.de/entdecken/groessen.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RuToSo">
+<meta property="og:title" content="Größenvergleich">
+<meta property="og:description" content="Vom Proton bis zum Rand des sichtbaren Universums – stufenlos gezoomt, alles im echten Größenverhältnis.">
+<meta property="og:url" content="https://rutoso.de/entdecken/groessen.html">
+<meta property="og:image" content="https://rutoso.de/icon-512.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1C5DA6">
+<style>
+:root{--blau:#1C5DA6;--gelb:#F5C330;--grund:#F3F6F9;--flaeche:#fff;--text:#16222E;--leise:#56677A;--linie:#DCE3EA;color-scheme:light;font-family:"Segoe UI",system-ui,Roboto,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--grund:#0E1822;--flaeche:#16232F;--text:#E8EEF4;--leise:#9AABBD;--linie:#263646;color-scheme:dark}}
+body{margin:0;background:var(--grund);color:var(--text);line-height:1.55}
+header{background:var(--blau);color:#fff;border-bottom:6px solid var(--gelb)}
+.kopf{max-width:52rem;margin:0 auto;padding:2.4rem 1.25rem;display:flex;gap:1.2rem;align-items:center}
+.kopf img{width:4.5rem;height:4.5rem;border-radius:1rem}
+h1{margin:0;font-size:clamp(1.8rem,5vw,2.6rem)}
+.kopf p{margin:.3rem 0 0;opacity:.9}
+a.kachel{display:block;background:var(--flaeche);border:1px solid var(--linie);border-radius:1rem;padding:1.3rem;color:inherit;text-decoration:none}
+a.kachel:hover,a.kachel:focus-visible{border-color:var(--blau);outline:none}
+a.kachel h2{margin:0 0 .3rem;font-size:1.15rem}
+a.kachel p{margin:0;color:var(--leise)}
+a.kachel span{display:block;margin-top:.7rem;color:var(--blau);font-weight:600}
+footer{max-width:52rem;margin:0 auto;padding:1rem 1.25rem 2rem;color:var(--leise);font-size:.9rem;display:flex;gap:1.2rem;flex-wrap:wrap}
+footer a{color:inherit}
+</style>
+<style>
+.inhalt{max-width:52rem;margin:0 auto;padding:2rem 1.25rem 3rem}
+.inhalt h2{font-size:1.3rem;margin:2rem 0 .6rem}
+.inhalt p{margin:.4rem 0}
+.liste{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));margin-top:1rem}
+.zurueck{display:inline-block;margin-bottom:1rem;color:var(--blau);font-weight:600;text-decoration:none}
+.karte{background:var(--flaeche);border:1px solid var(--linie);border-radius:1rem;padding:1.3rem;margin-top:1rem}
+.knopf{background:var(--blau);color:#fff;border:1px solid var(--blau);border-radius:.6rem;padding:.5rem .95rem;font:inherit;font-weight:600;cursor:pointer}
+.knopf.leise{background:transparent;color:var(--blau);border-color:var(--linie)}
+.knopf:hover,.knopf:focus-visible{outline:2px solid var(--gelb);outline-offset:1px}
+.knopfreihe{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:1rem}
+.hinweis{color:var(--leise);font-size:.9rem}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:.45rem .4rem;border-bottom:1px solid var(--linie)}
+th{color:var(--leise);font-weight:600;font-size:.9rem}
+td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
+@media (prefers-color-scheme:dark){.knopf.leise{color:#8DB8EA}.zurueck,a.kachel span{color:#8DB8EA}}
+</style>
+<style>
+#feld{width:100%;height:auto;display:block;border-radius:.8rem;background:#05090F;touch-action:none}
+.regler{display:flex;gap:.6rem;align-items:center;margin-top:1rem}
+.regler input{flex:1}
+.info{margin-top:1rem;padding:.6rem .9rem;border-radius:.6rem;background:var(--grund);border-left:4px solid var(--gelb);min-height:3.2rem}
+.info b{display:block}
+.massstab{font-variant-numeric:tabular-nums;color:var(--leise);font-size:.95rem}
+</style>
+</head>
+<body>
+<header><div class="kopf"><img src="/logo.svg" alt=""><div><h1>Größenvergleich</h1><p>Vom Proton bis zum Universum, im echten Verhältnis.</p></div></div></header>
+<div class="inhalt">
+  <a class="zurueck" href="/entdecken/">← Zur Übersicht</a>
+  <p data-t="intro">Vom kleinsten Baustein bis zum Rand des sichtbaren Universums sind es gut 41 Zehnerpotenzen. Zieh am Regler, scroll im Bild oder lass dich automatisch durchzoomen – jeder Kreis zeigt ein Objekt im echten Größenverhältnis.</p>
+  <div class="karte">
+    <canvas id="feld" width="800" height="800" role="img" aria-label="Kreise in echten Größenverhältnissen, vom Proton bis zum Universum"></canvas>
+    <div class="regler"><button class="knopf leise" id="kleiner" aria-label="Kleiner">−</button><input type="range" id="zoom" min="-15" max="27" step="0.01" value="0.3" aria-label="Maßstab"><button class="knopf leise" id="groesser" aria-label="Größer">+</button></div>
+    <div class="knopfreihe"><button class="knopf" id="flug">▶ Durchzoomen</button><span class="massstab" id="massstab"></span></div>
+    <div class="info" id="info" aria-live="polite"></div>
+  </div>
+  <p class="hinweis" data-t="hinweis">Gezeigt ist jeweils der Durchmesser oder die größte Länge. Bei Galaxien und Abständen sind es gerundete Werte, Angaben ohne Gewähr.</p>
+</div>
+<footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-30"> · Stand: 30.11.2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Impressum</a><a href="https://apps.rutoso.de/datenschutz.html">Datenschutz</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Nutzungsbedingungen</a></footer>
+<script>window.TEXTE={"en": {"Größenvergleich · RuToSo": "Size comparison · RuToSo", "Größenvergleich": "Size comparison", "Vom Proton bis zum Rand des sichtbaren Universums – stufenlos gezoomt, alles im echten Größenverhältnis.": "From a proton to the edge of the observable universe – zoom seamlessly, everything at true relative size.", "Vom Proton bis zum Universum, im echten Verhältnis.": "From a proton to the universe, at true scale.", "intro": "From the smallest building block to the edge of the observable universe spans more than 41 powers of ten. Drag the slider, scroll in the picture or let it zoom through on its own – each circle shows an object at its true relative size.", "Kreise in echten Größenverhältnissen, vom Proton bis zum Universum": "Circles at true relative size, from a proton to the universe", "Kleiner": "Smaller", "Größer": "Larger", "Maßstab": "Scale", "▶ Durchzoomen": "▶ Zoom through", "❚❚ Anhalten": "❚❚ Stop", "hinweis": "Each circle shows the diameter or greatest length. Galaxies and distances are rounded values. No guarantee of accuracy.", "Bildbreite: {w}": "Picture width: {w}", "Mio. km": "million km", "Lichtjahre": "light years", "Mio. Lichtjahre": "million light years", "Mrd. Lichtjahre": "billion light years"}, "sv": {"Größenvergleich · RuToSo": "Storleksjämförelse · RuToSo", "Größenvergleich": "Storleksjämförelse", "Vom Proton bis zum Rand des sichtbaren Universums – stufenlos gezoomt, alles im echten Größenverhältnis.": "Från en proton till kanten av det observerbara universum – zooma steglöst, allt i verklig storlek i förhållande till varandra.", "Vom Proton bis zum Universum, im echten Verhältnis.": "Från proton till universum, i verkliga proportioner.", "intro": "Från den minsta byggstenen till kanten av det observerbara universum är det drygt 41 tiopotenser. Dra i reglaget, scrolla i bilden eller låt den zooma igenom av sig själv – varje cirkel visar ett objekt i verklig proportion.", "Kreise in echten Größenverhältnissen, vom Proton bis zum Universum": "Cirklar i verkliga proportioner, från proton till universum", "Kleiner": "Mindre", "Größer": "Större", "Maßstab": "Skala", "▶ Durchzoomen": "▶ Zooma igenom", "❚❚ Anhalten": "❚❚ Stoppa", "hinweis": "Varje cirkel visar diametern eller största längden. Galaxer och avstånd är avrundade värden. Uppgifterna lämnas utan garanti.", "Bildbreite: {w}": "Bildbredd: {w}", "Mio. km": "milj. km", "Lichtjahre": "ljusår", "Mio. Lichtjahre": "miljoner ljusår", "Mrd. Lichtjahre": "miljarder ljusår"}};</script>
+<script src="/entdecken/sprache.js"></script>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script>
+<script>document.querySelectorAll('.mail').forEach(function(e){var a=e.dataset.u+'@'+e.dataset.d;e.textContent=a;if(e.tagName==='A')e.href='mailto:'+a})</script>
+<script>(function(){var j=new Date().getFullYear();document.querySelectorAll('.jahr').forEach(function(e){e.textContent=j});document.querySelectorAll('.stand').forEach(function(e){if(Date.now()-new Date(e.dataset.datum)>60*864e5)e.hidden=true})})()</script>
+<script>
+(function(){
+  var T=window.t,L=SPRACHE.L,LOC=SPRACHE.LOC;
+  var O=[{"m": 1.7e-15, "f": "#E8875F", "n": {"de": "Proton", "en": "Proton", "sv": "Proton"}, "s": {"de": "Baustein jedes Atomkerns.", "en": "Building block of every atomic nucleus.", "sv": "Byggsten i varje atomkärna."}}, {"m": 1.06e-10, "f": "#9FD8E0", "n": {"de": "Wasserstoffatom", "en": "Hydrogen atom", "sv": "Väteatom"}, "s": {"de": "Fast nur leerer Raum: Der Kern ist rund 60.000-mal kleiner.", "en": "Almost entirely empty space: the nucleus is about 60,000 times smaller.", "sv": "Nästan bara tomrum: kärnan är ungefär 60 000 gånger mindre."}}, {"m": 2e-09, "f": "#B48AD8", "n": {"de": "DNA-Strang (Breite)", "en": "DNA strand (width)", "sv": "DNA-sträng (bredd)"}, "s": {"de": "Ausgerollt wäre die DNA einer einzigen Zelle rund zwei Meter lang.", "en": "Unrolled, the DNA of a single cell would be about two metres long.", "sv": "Utrullat skulle DNA:t i en enda cell vara ungefär två meter långt."}}, {"m": 1e-07, "f": "#6FCF97", "n": {"de": "Grippevirus", "en": "Flu virus", "sv": "Influensavirus"}, "s": {"de": "Nur im Elektronenmikroskop zu sehen.", "en": "Only visible under an electron microscope.", "sv": "Syns bara i elektronmikroskop."}}, {"m": 2e-06, "f": "#9AD86F", "n": {"de": "Bakterium", "en": "Bacterium", "sv": "Bakterie"}, "s": {"de": "Ein typisches Darmbakterium ist etwa zwei Tausendstel Millimeter lang.", "en": "A typical gut bacterium is about two thousandths of a millimetre long.", "sv": "En typisk tarmbakterie är ungefär två tusendels millimeter lång."}}, {"m": 7.5e-06, "f": "#E05A5A", "n": {"de": "Rotes Blutkörperchen", "en": "Red blood cell", "sv": "Röd blodkropp"}, "s": {"de": "In deinem Körper sind rund 25 Billionen davon unterwegs.", "en": "Around 25 trillion of them are travelling through your body.", "sv": "Ungefär 25 biljoner av dem färdas runt i din kropp."}}, {"m": 7e-05, "f": "#C9B49A", "n": {"de": "Menschliches Haar (Dicke)", "en": "Human hair (thickness)", "sv": "Människohår (tjocklek)"}, "s": {"de": "Gerade noch mit bloßem Auge zu erkennen.", "en": "Just about visible to the naked eye.", "sv": "Precis synligt med blotta ögat."}}, {"m": 0.0005, "f": "#E8C98A", "n": {"de": "Sandkorn", "en": "Grain of sand", "sv": "Sandkorn"}, "s": {"de": "Ein halber Millimeter – und doch aus Trillionen Atomen.", "en": "Half a millimetre – yet made of quintillions of atoms.", "sv": "En halv millimeter – men ändå uppbyggt av triljoner atomer."}}, {"m": 0.014, "f": "#F5C330", "n": {"de": "Honigbiene", "en": "Honeybee", "sv": "Honungsbi"}, "s": {"de": "Eine Arbeiterin lebt im Sommer nur etwa sechs Wochen.", "en": "In summer, a worker bee lives for only about six weeks.", "sv": "Ett arbetsbi lever bara ungefär sex veckor på sommaren."}}, {"m": 0.067, "f": "#D8E05A", "n": {"de": "Tennisball", "en": "Tennis ball", "sv": "Tennisboll"}, "s": {"de": "Unser Alltagsmaßstab beginnt.", "en": "Our everyday scale begins.", "sv": "Vår vardagsskala börjar."}}, {"m": 1.75, "f": "#4C9BE8", "n": {"de": "Mensch", "en": "Human", "sv": "Människa"}, "s": {"de": "Du – zusammengesetzt aus rund 30 Billionen Körperzellen.", "en": "You – made up of around 30 trillion body cells.", "sv": "Du – uppbyggd av ungefär 30 biljoner kroppsceller."}}, {"m": 30, "f": "#5A7FE0", "n": {"de": "Blauwal", "en": "Blue whale", "sv": "Blåval"}, "s": {"de": "Das größte Tier, das je gelebt hat.", "en": "The largest animal that has ever lived.", "sv": "Det största djur som någonsin levt."}}, {"m": 157, "f": "#9AABBD", "n": {"de": "Kölner Dom", "en": "Cologne Cathedral", "sv": "Kölnerdomen"}, "s": {"de": "Über 600 Jahre Bauzeit, 157 Meter hoch.", "en": "Over 600 years in the making, 157 metres tall.", "sv": "Över 600 år att bygga, 157 meter hög."}}, {"m": 828, "f": "#B5B0A8", "n": {"de": "Burj Khalifa", "en": "Burj Khalifa", "sv": "Burj Khalifa"}, "s": {"de": "Das höchste Gebäude der Welt.", "en": "The tallest building in the world.", "sv": "Världens högsta byggnad."}}, {"m": 8849, "f": "#E8EEF4", "n": {"de": "Mount Everest", "en": "Mount Everest", "sv": "Mount Everest"}, "s": {"de": "Höchster Berg über dem Meeresspiegel.", "en": "Highest mountain above sea level.", "sv": "Högsta berget över havsytan."}}, {"m": 940000.0, "f": "#A89A8A", "n": {"de": "Zwergplanet Ceres", "en": "Dwarf planet Ceres", "sv": "Dvärgplaneten Ceres"}, "s": {"de": "Größtes Objekt im Asteroidengürtel.", "en": "Largest object in the asteroid belt.", "sv": "Största objektet i asteroidbältet."}}, {"m": 3475000.0, "f": "#D8D2C4", "n": {"de": "Mond", "en": "Moon", "sv": "Månen"}, "s": {"de": "Ein gutes Viertel so groß wie die Erde.", "en": "Just over a quarter the size of Earth.", "sv": "Drygt en fjärdedel så stor som jorden."}}, {"m": 12742000.0, "f": "#4C9BE8", "n": {"de": "Erde", "en": "Earth", "sv": "Jorden"}, "s": {"de": "Zuhause.", "en": "Home.", "sv": "Hemma."}}, {"m": 143000000.0, "f": "#D8B48A", "n": {"de": "Jupiter", "en": "Jupiter", "sv": "Jupiter"}, "s": {"de": "Passt elfmal nebeneinander die Erde hinein.", "en": "Eleven Earths would fit side by side across it.", "sv": "Elva jordklot får plats bredvid varandra tvärs över den."}}, {"m": 1392700000.0, "f": "#F5C330", "n": {"de": "Sonne", "en": "Sun", "sv": "Solen"}, "s": {"de": "Rund 109 Erden passen nebeneinander hinein.", "en": "Around 109 Earths would fit across it.", "sv": "Ungefär 109 jordklot får plats tvärs över den."}}, {"m": 299000000000.0, "f": "#4C9BE8", "n": {"de": "Erdbahn", "en": "Earth’s orbit", "sv": "Jordbanan"}, "s": {"de": "Einmal im Jahr umrundet: knapp 940 Millionen Kilometer.", "en": "Travelled once a year: almost 940 million kilometres.", "sv": "Ett varv per år: nästan 940 miljoner kilometer."}}, {"m": 1100000000000.0, "f": "#E8875F", "n": {"de": "Beteigeuze", "en": "Betelgeuse", "sv": "Betelgeuze"}, "s": {"de": "Roter Riesenstern im Orion – an Stelle der Sonne würde er bis über die Marsbahn reichen.", "en": "Red supergiant in Orion – in place of the Sun it would reach beyond the orbit of Mars.", "sv": "Röd superjätte i Orion – i solens ställe skulle den nå förbi Mars bana."}}, {"m": 9000000000000.0, "f": "#5A7FE0", "n": {"de": "Neptunbahn", "en": "Neptune’s orbit", "sv": "Neptunus bana"}, "s": {"de": "Der Rand des Planetensystems.", "en": "The edge of the planetary system.", "sv": "Planetsystemets kant."}}, {"m": 4e+16, "f": "#E8EEF4", "n": {"de": "Abstand zu Proxima Centauri", "en": "Distance to Proxima Centauri", "sv": "Avstånd till Proxima Centauri"}, "s": {"de": "Der nächste Stern: 4,2 Lichtjahre.", "en": "The nearest star: 4.2 light years.", "sv": "Närmaste stjärnan: 4,2 ljusår."}}, {"m": 9.5e+20, "f": "#B48AD8", "n": {"de": "Milchstraße", "en": "Milky Way", "sv": "Vintergatan"}, "s": {"de": "Rund 100.000 Lichtjahre und Hunderte Milliarden Sterne.", "en": "About 100,000 light years and hundreds of billions of stars.", "sv": "Ungefär 100 000 ljusår och hundratals miljarder stjärnor."}}, {"m": 2.4e+22, "f": "#9FD8E0", "n": {"de": "Abstand zur Andromedagalaxie", "en": "Distance to the Andromeda Galaxy", "sv": "Avstånd till Andromedagalaxen"}, "s": {"de": "Eines der fernsten Objekte, die man mit bloßem Auge sehen kann.", "en": "One of the most distant objects you can see with the naked eye.", "sv": "Ett av de mest avlägsna objekt man kan se med blotta ögat."}}, {"m": 9.5e+22, "f": "#6FCF97", "n": {"de": "Lokale Gruppe", "en": "Local Group", "sv": "Lokala galaxhopen"}, "s": {"de": "Unsere Nachbarschaft aus über 50 Galaxien.", "en": "Our neighbourhood of more than 50 galaxies.", "sv": "Vårt grannskap med över 50 galaxer."}}, {"m": 8.8e+26, "f": "#F5C330", "n": {"de": "Beobachtbares Universum", "en": "Observable universe", "sv": "Det observerbara universum"}, "s": {"de": "Weiter können wir nicht sehen – rund 93 Milliarden Lichtjahre.", "en": "We can’t see any further – about 93 billion light years.", "sv": "Längre än så kan vi inte se – ungefär 93 miljarder ljusår."}}];
+  var cv=document.getElementById('feld'),cx=cv.getContext('2d'),S=cv.width,regler=document.getElementById('zoom');
+  var LJ=9.4607e15;
+  function z(x,st){return x.toLocaleString(LOC,{maximumFractionDigits:st})}
+  function laenge(m){
+    if(m<1e-12)return z(m*1e15,1)+' fm';if(m<1e-9)return z(m*1e12,0)+' pm';if(m<1e-6)return z(m*1e9,0)+' nm';
+    if(m<1e-3)return z(m*1e6,0)+' µm';if(m<1)return z(m*1e3,m<1e-2?1:0)+' mm';if(m<1e3)return z(m,m<10?2:0)+' m';
+    if(m<1e9)return z(m/1e3,0)+' km';if(m<1e15)return z(m/1e9,0)+' '+T('Mio. km');
+    var lj=m/LJ;return lj<1e6?z(lj,1)+' '+T('Lichtjahre'):lj<1e9?z(lj/1e6,1)+' '+T('Mio. Lichtjahre'):z(lj/1e9,0)+' '+T('Mrd. Lichtjahre');
+  }
+  function zeichne(){
+    var Z=+regler.value,breite=Math.pow(10,Z);
+    cx.clearRect(0,0,S,S);
+    var sichtbar=O.filter(function(o){var d=o.m/breite*S;return d>3&&d<S*6});
+    var mitte=null,best=1e9;
+    O.forEach(function(o){var d=Math.abs(Math.log10(o.m/breite)+0.35);if(d<best){best=d;mitte=o}});
+    sichtbar.forEach(function(o){
+      var r=o.m/breite*S/2,a=Math.min(1,Math.max(.15,1.6-Math.abs(Math.log10(o.m/breite)+0.35)));
+      cx.globalAlpha=a;cx.strokeStyle=o.f;cx.lineWidth=o===mitte?3:1.5;
+      cx.beginPath();cx.arc(S/2,S/2,Math.max(r,1.5),0,7);cx.stroke();
+      if(o===mitte){cx.globalAlpha=.12;cx.fillStyle=o.f;cx.fill()}
+      if(r>14&&S/2-r>24){cx.globalAlpha=a;cx.fillStyle=o.f;cx.font='600 '+(o===mitte?20:15)+'px system-ui,sans-serif';cx.textAlign='center';cx.fillText(o.n[L],S/2,S/2-r-8)}
+    });
+    cx.globalAlpha=1;
+    // Maßstabsbalken: 1/5 der Bildbreite
+    cx.strokeStyle='rgba(255,255,255,.7)';cx.lineWidth=2;cx.beginPath();cx.moveTo(24,S-28);cx.lineTo(24+S/5,S-28);cx.moveTo(24,S-34);cx.lineTo(24,S-22);cx.moveTo(24+S/5,S-34);cx.lineTo(24+S/5,S-22);cx.stroke();
+    cx.fillStyle='rgba(255,255,255,.8)';cx.font='15px system-ui,sans-serif';cx.textAlign='left';cx.fillText(laenge(breite/5),24,S-40);
+    document.getElementById('massstab').textContent=T('Bildbreite: {w}',{w:laenge(breite)});
+    var info=document.getElementById('info');
+    info.innerHTML='<b></b><span></span>';info.querySelector('b').textContent=mitte.n[L]+' · '+laenge(mitte.m);info.querySelector('span').textContent=mitte.s[L];
+  }
+  regler.addEventListener('input',function(){stopp();zeichne()});
+  function schritt(d){regler.value=Math.min(27,Math.max(-15,+regler.value+d));zeichne()}
+  document.getElementById('kleiner').onclick=function(){stopp();schritt(-0.5)};
+  document.getElementById('groesser').onclick=function(){stopp();schritt(0.5)};
+  cv.addEventListener('wheel',function(e){e.preventDefault();stopp();schritt(e.deltaY>0?0.12:-0.12)},{passive:false});
+  var zieh=null;
+  cv.addEventListener('pointerdown',function(e){zieh=e.clientY;cv.setPointerCapture(e.pointerId)});
+  cv.addEventListener('pointermove',function(e){if(zieh===null)return;stopp();schritt((e.clientY-zieh)/120);zieh=e.clientY});
+  cv.addEventListener('pointerup',function(){zieh=null});
+  var laeuft=false,knopf=document.getElementById('flug'),letzt=0;
+  function stopp(){if(laeuft){laeuft=false;knopf.textContent=T('▶ Durchzoomen')}}
+  function flug(t){if(!laeuft)return;var dt=letzt?Math.min(.1,(t-letzt)/1000):0;letzt=t;
+    if(+regler.value>=27){stopp();return}regler.value=+regler.value+dt*1.1;zeichne();requestAnimationFrame(flug)}
+  knopf.onclick=function(){if(laeuft){stopp();return}if(+regler.value>=26.9)regler.value=-15;laeuft=true;letzt=0;knopf.textContent=T('❚❚ Anhalten');requestAnimationFrame(flug)};
+  zeichne();
+})();
+</script>
+</body>
+</html>

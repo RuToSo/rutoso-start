@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Weltuhr · RuToSo</title>
+<meta name="description" content="Wie spät ist es anderswo? Weltuhr mit live berechneter Tag-Nacht-Grenze.">
+<link rel="canonical" href="https://rutoso.de/entdecken/weltuhr.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RuToSo">
+<meta property="og:title" content="Weltuhr">
+<meta property="og:description" content="Wie spät ist es anderswo? Weltuhr mit live berechneter Tag-Nacht-Grenze.">
+<meta property="og:url" content="https://rutoso.de/entdecken/weltuhr.html">
+<meta property="og:image" content="https://rutoso.de/icon-512.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1C5DA6">
+<style>
+:root{--blau:#1C5DA6;--gelb:#F5C330;--grund:#F3F6F9;--flaeche:#fff;--text:#16222E;--leise:#56677A;--linie:#DCE3EA;color-scheme:light;font-family:"Segoe UI",system-ui,Roboto,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--grund:#0E1822;--flaeche:#16232F;--text:#E8EEF4;--leise:#9AABBD;--linie:#263646;color-scheme:dark}}
+body{margin:0;background:var(--grund);color:var(--text);line-height:1.55}
+header{background:var(--blau);color:#fff;border-bottom:6px solid var(--gelb)}
+.kopf{max-width:52rem;margin:0 auto;padding:2.4rem 1.25rem;display:flex;gap:1.2rem;align-items:center}
+.kopf img{width:4.5rem;height:4.5rem;border-radius:1rem}
+h1{margin:0;font-size:clamp(1.8rem,5vw,2.6rem)}
+.kopf p{margin:.3rem 0 0;opacity:.9}
+a.kachel{display:block;background:var(--flaeche);border:1px solid var(--linie);border-radius:1rem;padding:1.3rem;color:inherit;text-decoration:none}
+a.kachel:hover,a.kachel:focus-visible{border-color:var(--blau);outline:none}
+a.kachel h2{margin:0 0 .3rem;font-size:1.15rem}
+a.kachel p{margin:0;color:var(--leise)}
+a.kachel span{display:block;margin-top:.7rem;color:var(--blau);font-weight:600}
+footer{max-width:52rem;margin:0 auto;padding:1rem 1.25rem 2rem;color:var(--leise);font-size:.9rem;display:flex;gap:1.2rem;flex-wrap:wrap}
+footer a{color:inherit}
+</style>
+<style>
+.inhalt{max-width:52rem;margin:0 auto;padding:2rem 1.25rem 3rem}
+.inhalt h2{font-size:1.3rem;margin:2rem 0 .6rem}
+.inhalt p{margin:.4rem 0}
+.liste{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));margin-top:1rem}
+.zurueck{display:inline-block;margin-bottom:1rem;color:var(--blau);font-weight:600;text-decoration:none}
+.karte{background:var(--flaeche);border:1px solid var(--linie);border-radius:1rem;padding:1.3rem;margin-top:1rem}
+.knopf{background:var(--blau);color:#fff;border:1px solid var(--blau);border-radius:.6rem;padding:.5rem .95rem;font:inherit;font-weight:600;cursor:pointer}
+.knopf.leise{background:transparent;color:var(--blau);border-color:var(--linie)}
+.knopf:hover,.knopf:focus-visible{outline:2px solid var(--gelb);outline-offset:1px}
+.knopfreihe{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:1rem}
+.hinweis{color:var(--leise);font-size:.9rem}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:.45rem .4rem;border-bottom:1px solid var(--linie)}
+th{color:var(--leise);font-weight:600;font-size:.9rem}
+td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
+@media (prefers-color-scheme:dark){.knopf.leise{color:#8DB8EA}.zurueck,a.kachel span{color:#8DB8EA}}
+</style>
+<style>
+#karte{width:100%;height:auto;display:block;border-radius:.8rem;background:#0B1B2A}
+.uhren{display:grid;grid-template-columns:repeat(auto-fill,minmax(12.5rem,1fr));gap:.8rem;margin-top:1rem}
+.uhr{background:var(--flaeche);border:1px solid var(--linie);border-radius:1rem;padding:.9rem 1rem;position:relative}
+.uhr.eigene{border-color:var(--blau)}
+.uhr b{display:block;font-size:2rem;font-variant-numeric:tabular-nums;line-height:1.2}
+.uhr .ort{font-weight:600}
+.uhr .zusatz{color:var(--leise);font-size:.9rem}
+.uhr button{position:absolute;top:.5rem;right:.5rem;border:0;background:none;color:var(--leise);font-size:1.1rem;cursor:pointer;padding:.2rem .4rem;border-radius:.4rem}
+.uhr button:hover,.uhr button:focus-visible{background:var(--grund);outline:none}
+.wahl{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+.wahl select{font:inherit;padding:.45rem .6rem;border:1px solid var(--linie);border-radius:.5rem;background:var(--flaeche);color:var(--text)}
+</style>
+</head>
+<body>
+<header><div class="kopf"><img src="/logo.svg" alt=""><div><h1>Weltuhr</h1><p>Wie spät ist es anderswo – und wo ist gerade Nacht?</p></div></div></header>
+<div class="inhalt">
+  <a class="zurueck" href="/entdecken/">← Zur Übersicht</a>
+  <p data-t="intro">Wie spät ist es gerade anderswo – und wo auf der Erde ist es Tag oder Nacht? Die Karte zeigt die Tag-Nacht-Grenze live, die gelbe Sonne steht über dem Ort, an dem sie gerade senkrecht scheint.</p>
+  <div class="karte">
+    <canvas id="karte" width="1080" height="540" role="img" aria-label="Weltkarte mit Tag- und Nachtseite der Erde"></canvas>
+  </div>
+  <div class="uhren" id="uhren" aria-live="off"></div>
+  <div class="wahl"><label for="neu">Ort hinzufügen:</label><select id="neu"></select><button class="knopf leise" id="dazu">Hinzufügen</button></div>
+  <p class="hinweis" data-t="hinweis">Die Auswahl steht in der Adresse dieser Seite – setz dir ein Lesezeichen, dann bleibt sie erhalten. Gespeichert wird nichts. Zeiten nach den Zeitzonen deines Geräts, inklusive Sommerzeit.</p>
+</div>
+<footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-30"> · Stand: 30.11.2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Impressum</a><a href="https://apps.rutoso.de/datenschutz.html">Datenschutz</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Nutzungsbedingungen</a></footer>
+<script>window.TEXTE={"en": {"Weltuhr · RuToSo": "World clock · RuToSo", "Weltuhr": "World clock", "Wie spät ist es anderswo? Weltuhr mit live berechneter Tag-Nacht-Grenze.": "What time is it elsewhere? A world clock with a live day-night line.", "Wie spät ist es anderswo – und wo ist gerade Nacht?": "What time is it elsewhere – and where is it night right now?", "intro": "What time is it somewhere else right now – and where on Earth is it day or night? The map shows the line between day and night live; the yellow sun sits above the place where it is shining straight down.", "Weltkarte mit Tag- und Nachtseite der Erde": "World map showing the day and night sides of the Earth", "Ort hinzufügen:": "Add a place:", "Hinzufügen": "Add", "hinweis": "Your selection is kept in the address of this page – bookmark it to keep it. Nothing is stored. Times follow your device’s time zone data, including daylight saving time.", "gleiche Zeit wie bei dir": "same time as you", "{d} gegenüber dir": "{d} compared to you", "Deine Zeit": "Your time", "Tag": "day", "Dämmerung": "twilight", "Nacht": "night", "{o} entfernen": "Remove {o}"}, "sv": {"Weltuhr · RuToSo": "Världsklocka · RuToSo", "Weltuhr": "Världsklocka", "Wie spät ist es anderswo? Weltuhr mit live berechneter Tag-Nacht-Grenze.": "Vad är klockan någon annanstans? Världsklocka med dag- och nattgräns i realtid.", "Wie spät ist es anderswo – und wo ist gerade Nacht?": "Vad är klockan någon annanstans – och var är det natt just nu?", "intro": "Vad är klockan just nu någon annanstans – och var på jorden är det dag eller natt? Kartan visar gränsen mellan dag och natt i realtid; den gula solen står över platsen där den lyser rakt ner.", "Weltkarte mit Tag- und Nachtseite der Erde": "Världskarta med jordens dag- och nattsida", "Ort hinzufügen:": "Lägg till en plats:", "Hinzufügen": "Lägg till", "hinweis": "Ditt urval finns i sidans adress – spara den som bokmärke så finns den kvar. Ingenting sparas. Tiderna följer tidszonerna i din enhet, inklusive sommartid.", "gleiche Zeit wie bei dir": "samma tid som hos dig", "{d} gegenüber dir": "{d} jämfört med dig", "Deine Zeit": "Din tid", "Tag": "dag", "Dämmerung": "skymning", "Nacht": "natt", "{o} entfernen": "Ta bort {o}"}};</script>
+<script src="/entdecken/sprache.js"></script>
+<script src="/entdecken/weltkarte.js"></script>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script>
+<script>document.querySelectorAll('.mail').forEach(function(e){var a=e.dataset.u+'@'+e.dataset.d;e.textContent=a;if(e.tagName==='A')e.href='mailto:'+a})</script>
+<script>(function(){var j=new Date().getFullYear();document.querySelectorAll('.jahr').forEach(function(e){e.textContent=j});document.querySelectorAll('.stand').forEach(function(e){if(Date.now()-new Date(e.dataset.datum)>60*864e5)e.hidden=true})})()</script>
+<script>
+(function(){
+  var T=window.t,L=SPRACHE.L,LOC=SPRACHE.LOC,RAD=Math.PI/180;
+  var ORTE=[{"id": "berlin", "tz": "Europe/Berlin", "b": 52.52, "l": 13.4, "n": {"de": "Berlin", "en": "Berlin", "sv": "Berlin"}}, {"id": "stockholm", "tz": "Europe/Stockholm", "b": 59.33, "l": 18.07, "n": {"de": "Stockholm", "en": "Stockholm", "sv": "Stockholm"}}, {"id": "kiruna", "tz": "Europe/Stockholm", "b": 67.86, "l": 20.23, "n": {"de": "Kiruna", "en": "Kiruna", "sv": "Kiruna"}}, {"id": "london", "tz": "Europe/London", "b": 51.51, "l": -0.13, "n": {"de": "London", "en": "London", "sv": "London"}}, {"id": "reykjavik", "tz": "Atlantic/Reykjavik", "b": 64.15, "l": -21.94, "n": {"de": "Reykjavík", "en": "Reykjavík", "sv": "Reykjavik"}}, {"id": "moskau", "tz": "Europe/Moscow", "b": 55.76, "l": 37.62, "n": {"de": "Moskau", "en": "Moscow", "sv": "Moskva"}}, {"id": "kairo", "tz": "Africa/Cairo", "b": 30.04, "l": 31.24, "n": {"de": "Kairo", "en": "Cairo", "sv": "Kairo"}}, {"id": "kapstadt", "tz": "Africa/Johannesburg", "b": -33.92, "l": 18.42, "n": {"de": "Kapstadt", "en": "Cape Town", "sv": "Kapstaden"}}, {"id": "dubai", "tz": "Asia/Dubai", "b": 25.2, "l": 55.27, "n": {"de": "Dubai", "en": "Dubai", "sv": "Dubai"}}, {"id": "delhi", "tz": "Asia/Kolkata", "b": 28.61, "l": 77.21, "n": {"de": "Neu-Delhi", "en": "New Delhi", "sv": "New Delhi"}}, {"id": "singapur", "tz": "Asia/Singapore", "b": 1.35, "l": 103.82, "n": {"de": "Singapur", "en": "Singapore", "sv": "Singapore"}}, {"id": "peking", "tz": "Asia/Shanghai", "b": 39.9, "l": 116.4, "n": {"de": "Peking", "en": "Beijing", "sv": "Peking"}}, {"id": "tokio", "tz": "Asia/Tokyo", "b": 35.68, "l": 139.69, "n": {"de": "Tokio", "en": "Tokyo", "sv": "Tokyo"}}, {"id": "sydney", "tz": "Australia/Sydney", "b": -33.87, "l": 151.21, "n": {"de": "Sydney", "en": "Sydney", "sv": "Sydney"}}, {"id": "auckland", "tz": "Pacific/Auckland", "b": -36.85, "l": 174.76, "n": {"de": "Auckland", "en": "Auckland", "sv": "Auckland"}}, {"id": "honolulu", "tz": "Pacific/Honolulu", "b": 21.31, "l": -157.86, "n": {"de": "Honolulu", "en": "Honolulu", "sv": "Honolulu"}}, {"id": "anchorage", "tz": "America/Anchorage", "b": 61.22, "l": -149.9, "n": {"de": "Anchorage", "en": "Anchorage", "sv": "Anchorage"}}, {"id": "losangeles", "tz": "America/Los_Angeles", "b": 34.05, "l": -118.24, "n": {"de": "Los Angeles", "en": "Los Angeles", "sv": "Los Angeles"}}, {"id": "mexiko", "tz": "America/Mexico_City", "b": 19.43, "l": -99.13, "n": {"de": "Mexiko-Stadt", "en": "Mexico City", "sv": "Mexico City"}}, {"id": "newyork", "tz": "America/New_York", "b": 40.71, "l": -74.01, "n": {"de": "New York", "en": "New York", "sv": "New York"}}, {"id": "saopaulo", "tz": "America/Sao_Paulo", "b": -23.55, "l": -46.63, "n": {"de": "São Paulo", "en": "São Paulo", "sv": "São Paulo"}}, {"id": "mcmurdo", "tz": "Antarctica/McMurdo", "b": -77.85, "l": 166.67, "n": {"de": "McMurdo (Antarktis)", "en": "McMurdo (Antarctica)", "sv": "McMurdo (Antarktis)"}}];
+  var START=['berlin','stockholm','newyork','tokio','sydney'];
+  function ausAdresse(){var m=location.hash.match(/orte=([a-z,]+)/);var l=m?m[1].split(','):START;return l.filter(function(i){return ORTE.some(function(o){return o.id===i})})}
+  var auswahl=ausAdresse();
+  function merken(){var u=new URL(location.href);u.hash='orte='+auswahl.join(',');history.replaceState(null,'',u)}
+
+  // Sonnenstand (vereinfacht nach dem Astronomical Almanac, auf etwa 0,1° genau)
+  function sonne(ms){
+    var n=ms/864e5-10957.5,Lm=(280.46+0.9856474*n)%360,g=(357.528+0.9856003*n)*RAD;
+    var lam=(Lm+1.915*Math.sin(g)+0.02*Math.sin(2*g))*RAD,eps=(23.439-0.0000004*n)*RAD;
+    var dek=Math.asin(Math.sin(eps)*Math.sin(lam)),ra=Math.atan2(Math.cos(eps)*Math.sin(lam),Math.cos(lam))/RAD;
+    var gmst=(280.46061837+360.98564736629*n)%360,laenge=((ra-gmst)%360+540)%360-180;
+    return {dek:dek,laenge:laenge};
+  }
+  function hoehe(s,b,l){var h=(l-s.laenge)*RAD;return Math.asin(Math.sin(b*RAD)*Math.sin(s.dek)+Math.cos(b*RAD)*Math.cos(s.dek)*Math.cos(h))/RAD}
+
+  var cv=document.getElementById('karte'),cx=cv.getContext('2d'),W=cv.width,H=cv.height,land=new Path2D(window.WELTKARTE||'');
+  var NW=360,NH=180,nacht=document.createElement('canvas');nacht.width=NW;nacht.height=NH;
+  function xy(b,l){return [(l+180)/360*W,(90-b)/180*H]}
+  function karte(ms){
+    var s=sonne(ms);
+    cx.fillStyle='#0B1B2A';cx.fillRect(0,0,W,H);
+    cx.save();cx.scale(W/360,H/180);cx.fillStyle='#2C5A43';cx.fill(land);cx.restore();
+    // Nachtseite: für jeden Punkt der Karte die Sonnenhöhe, mit weichem Übergang durch die Dämmerung
+    var bild=nacht.getContext('2d'),daten=bild.createImageData(NW,NH),px=daten.data;
+    for(var y=0;y<NH;y++){var b=(90-(y+.5)*180/NH)*RAD,sb=Math.sin(b)*Math.sin(s.dek),cb=Math.cos(b)*Math.cos(s.dek);
+      for(var x=0;x<NW;x++){var h=((x+.5)*360/NW-180-s.laenge)*RAD,hs=Math.asin(sb+cb*Math.cos(h))/RAD;
+        var a=hs>0.8?0:hs<-12?0.62:(0.8-hs)/12.8*0.62,i=(y*NW+x)*4;px[i]=3;px[i+1]=8;px[i+2]=16;px[i+3]=a*255}}
+    bild.putImageData(daten,0,0);cx.imageSmoothingEnabled=true;cx.drawImage(nacht,0,0,W,H);
+    // Sonne
+    var p=xy(s.dek/RAD,s.laenge);
+    var g=cx.createRadialGradient(p[0],p[1],0,p[0],p[1],28);g.addColorStop(0,'rgba(245,195,48,.9)');g.addColorStop(1,'rgba(245,195,48,0)');
+    cx.fillStyle=g;cx.beginPath();cx.arc(p[0],p[1],28,0,7);cx.fill();cx.fillStyle='#F5C330';cx.beginPath();cx.arc(p[0],p[1],8,0,7);cx.fill();
+    // Orte
+    cx.font='600 17px system-ui,sans-serif';
+    auswahl.forEach(function(id){var o=ORTE.filter(function(x){return x.id===id})[0];var q=xy(o.b,o.l);
+      cx.fillStyle='#fff';cx.beginPath();cx.arc(q[0],q[1],4.5,0,7);cx.fill();
+      var rechts=q[0]<W-150;cx.textAlign=rechts?'left':'right';cx.fillStyle='rgba(0,0,0,.55)';cx.fillText(o.n[L],q[0]+(rechts?10:-10)+1,q[1]+6);cx.fillStyle='#E8EEF4';cx.fillText(o.n[L],q[0]+(rechts?10:-10),q[1]+5)});
+    return s;
+  }
+  function versatz(tz,ms){
+    var d=new Date(ms),f=function(z){var p=new Intl.DateTimeFormat('en-US',{timeZone:z,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric'}).formatToParts(d),w={};p.forEach(function(x){w[x.type]=x.value});return Date.UTC(+w.year,w.month-1,+w.day,+w.hour,+w.minute)};
+    return Math.round((f(tz)-f(Intl.DateTimeFormat().resolvedOptions().timeZone))/6e4);
+  }
+  function diff(min){if(!min)return T('gleiche Zeit wie bei dir');var v=min>0?'+':'−',a=Math.abs(min),h=Math.floor(a/60),m=a%60;return T('{d} gegenüber dir',{d:v+h+(m?':'+(m<10?'0':'')+m:'')+' h'})}
+  var feld=document.getElementById('uhren');
+  function uhren(ms,s){
+    var d=new Date(ms),html='';
+    var eigen=Intl.DateTimeFormat().resolvedOptions().timeZone;
+    html+='<div class="uhr eigene"><span class="ort">'+T('Deine Zeit')+'</span><b>'+d.toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit',second:'2-digit'})+'</b><span class="zusatz">'+d.toLocaleDateString(LOC,{weekday:'long',day:'numeric',month:'long'})+'</span></div>';
+    auswahl.forEach(function(id){
+      var o=ORTE.filter(function(x){return x.id===id})[0],hs=hoehe(s,o.b,o.l);
+      var zu=hs>0?'☀ '+T('Tag'):hs>-6?'◐ '+T('Dämmerung'):'☾ '+T('Nacht');
+      html+='<div class="uhr"><span class="ort"></span><b>'+d.toLocaleTimeString(LOC,{timeZone:o.tz,hour:'2-digit',minute:'2-digit'})+'</b>'+
+        '<span class="zusatz">'+d.toLocaleDateString(LOC,{timeZone:o.tz,weekday:'short',day:'numeric',month:'short'})+' · '+zu+'<br>'+diff(versatz(o.tz,ms))+'</span>'+
+        '<button data-weg="'+o.id+'"></button></div>';
+    });
+    feld.innerHTML=html;
+    feld.querySelectorAll('.uhr:not(.eigene)').forEach(function(e,i){var o=ORTE.filter(function(x){return x.id===auswahl[i]})[0];e.querySelector('.ort').textContent=o.n[L];var b=e.querySelector('button');b.textContent='×';b.setAttribute('aria-label',T('{o} entfernen',{o:o.n[L]}))});
+  }
+  var wahl=document.getElementById('neu');
+  function liste(){wahl.innerHTML='';ORTE.filter(function(o){return auswahl.indexOf(o.id)<0}).sort(function(a,b){return a.n[L].localeCompare(b.n[L],LOC)}).forEach(function(o){var e=document.createElement('option');e.value=o.id;e.textContent=o.n[L];wahl.appendChild(e)});document.getElementById('dazu').disabled=!wahl.options.length}
+  document.getElementById('dazu').onclick=function(){if(!wahl.value)return;auswahl.push(wahl.value);merken();liste();takt()};
+  feld.addEventListener('click',function(e){var id=e.target.dataset&&e.target.dataset.weg;if(!id)return;auswahl=auswahl.filter(function(x){return x!==id});merken();liste();takt()});
+  var letzteKarte=0;
+  function takt(){var ms=Date.now(),s=sonne(ms);if(ms-letzteKarte>30000||!letzteKarte){karte(ms);letzteKarte=ms}else karte(ms);uhren(ms,s)}
+  liste();takt();setInterval(function(){var ms=Date.now();uhren(ms,sonne(ms));if(ms-letzteKarte>30000){karte(ms);letzteKarte=ms}},1000);
+})();
+</script>
+</body>
+</html>
