@@ -79,7 +79,7 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
 <header><div class="kopf"><img src="/logo.svg" alt=""><div><h1>Reaktionstest</h1><p>Wie schnell bist du wirklich?</p></div></div></header>
 <div class="inhalt">
   <a class="zurueck" href="/entdecken/">← Zur Übersicht</a>
-  <p>Warte, bis das Feld <b>grün</b> wird, und tippe dann so schnell du kannst – mit Finger, Maus oder Leertaste. Nach fünf Runden bekommst du deine Auswertung.</p>
+  <p data-t="intro">Warte, bis das Feld <b>grün</b> wird, und tippe dann so schnell du kannst – mit Finger, Maus oder Leertaste. Nach fünf Runden bekommst du deine Auswertung.</p>
   <button id="feld" class="feld start" type="button">
     <span class="gross" id="f-gross">Los geht's</span>
     <span class="klein" id="f-klein">Tippen zum Starten</span>
@@ -106,6 +106,67 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
   <p class="hinweis">Gemessen wird nur in deinem Browser, nichts wird gespeichert oder übertragen. Der Rekord gilt, solange die Seite offen ist.</p>
 </div>
 <footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-24"> · Stand: 24.11.2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Impressum</a><a href="https://apps.rutoso.de/datenschutz.html">Datenschutz</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Nutzungsbedingungen</a></footer>
+<script>window.TEXTE={
+"en": {
+"Reaktionstest · RuToSo": "Reaction test · RuToSo",
+"Reaktionstest": "Reaction test",
+"Teste deine Reaktionszeit: Sobald das Feld grün wird, so schnell wie möglich tippen. Fünf Runden, mit Auswertung.": "How fast do you react? Wait for green, tap, and get your results after five rounds.",
+"Wie schnell bist du wirklich?": "How fast are you really?",
+"intro": "Wait until the box turns <b>green<\/b>, then tap as fast as you can – with your finger, mouse or space bar. After five rounds you get your results.",
+"Los geht's": "Let's go",
+"Tippen zum Starten": "Tap to start",
+"Ergebnisse der Runden": "Results of the rounds",
+"Durchschnitt": "Average",
+"Beste Runde": "Best round",
+"Dein Rekord heute": "Your record today",
+"↻ Noch eine Runde": "↻ Another round",
+"Gut zu wissen": "Good to know",
+"Die meisten Menschen reagieren auf ein Lichtsignal in etwa 200 bis 300 Millisekunden. Müdigkeit, Ablenkung und Übung machen dabei einen spürbaren Unterschied. Auch dein Gerät spielt mit: Bildschirm, Maus und Browser brauchen selbst ein paar Millisekunden, deshalb sind die Werte am Handy oft etwas höher.": "Most people react to a light signal in about 200 to 300 milliseconds. Tiredness, distraction and practice make a noticeable difference. Your device plays a part too: the screen, mouse and browser need a few milliseconds themselves, which is why results on a phone are often a bit higher.",
+"Gemessen wird nur in deinem Browser, nichts wird gespeichert oder übertragen. Der Rekord gilt, solange die Seite offen ist.": "Everything is measured only in your browser; nothing is stored or sent. The record lasts as long as the page is open.",
+"Warte …": "Wait …",
+"Erst tippen, wenn es grün wird": "Only tap when it turns green",
+"JETZT!": "NOW!",
+"Zu früh!": "Too early!",
+"Tippen, um diese Runde zu wiederholen": "Tap to repeat this round",
+"Fertig! Deine Auswertung steht unten.": "Done! Your results are below.",
+"Runde {r} von {n} · Tippen für die nächste": "Round {r} of {n} · tap for the next one",
+"Blitzschnell! Da kann kaum jemand mithalten.": "Lightning fast! Hardly anyone can keep up with that.",
+"Sehr gut – deutlich schneller als die meisten.": "Very good – clearly faster than most people.",
+"Gut! Genau im typischen Bereich.": "Good! Right in the typical range.",
+"Solide. Mit etwas Übung geht da noch was.": "Solid. With a bit of practice there’s more to come.",
+"Ganz entspannt. Vielleicht erst mal einen Kaffee?": "Very relaxed. Maybe a coffee first?"
+},
+"sv": {
+"Reaktionstest · RuToSo": "Reaktionstest · RuToSo",
+"Reaktionstest": "Reaktionstest",
+"Teste deine Reaktionszeit: Sobald das Feld grün wird, so schnell wie möglich tippen. Fünf Runden, mit Auswertung.": "Hur snabbt reagerar du? Vänta på grönt, tryck och få ditt resultat efter fem omgångar.",
+"Wie schnell bist du wirklich?": "Hur snabb är du egentligen?",
+"intro": "Vänta tills rutan blir <b>grön<\/b> och tryck sedan så snabbt du kan – med fingret, musen eller mellanslag. Efter fem omgångar får du ditt resultat.",
+"Los geht's": "Nu kör vi",
+"Tippen zum Starten": "Tryck för att starta",
+"Ergebnisse der Runden": "Omgångarnas resultat",
+"Durchschnitt": "Genomsnitt",
+"Beste Runde": "Bästa omgång",
+"Dein Rekord heute": "Ditt rekord i dag",
+"↻ Noch eine Runde": "↻ En omgång till",
+"Gut zu wissen": "Bra att veta",
+"Die meisten Menschen reagieren auf ein Lichtsignal in etwa 200 bis 300 Millisekunden. Müdigkeit, Ablenkung und Übung machen dabei einen spürbaren Unterschied. Auch dein Gerät spielt mit: Bildschirm, Maus und Browser brauchen selbst ein paar Millisekunden, deshalb sind die Werte am Handy oft etwas höher.": "De flesta reagerar på en ljussignal på ungefär 200 till 300 millisekunder. Trötthet, distraktion och övning gör märkbar skillnad. Även din enhet spelar in: skärm, mus och webbläsare behöver själva några millisekunder, därför är värdena på mobilen ofta lite högre.",
+"Gemessen wird nur in deinem Browser, nichts wird gespeichert oder übertragen. Der Rekord gilt, solange die Seite offen ist.": "Allt mäts bara i din webbläsare; ingenting sparas eller skickas. Rekordet gäller så länge sidan är öppen.",
+"Warte …": "Vänta …",
+"Erst tippen, wenn es grün wird": "Tryck först när det blir grönt",
+"JETZT!": "NU!",
+"Zu früh!": "För tidigt!",
+"Tippen, um diese Runde zu wiederholen": "Tryck för att göra om omgången",
+"Fertig! Deine Auswertung steht unten.": "Klart! Ditt resultat står nedan.",
+"Runde {r} von {n} · Tippen für die nächste": "Omgång {r} av {n} · tryck för nästa",
+"Blitzschnell! Da kann kaum jemand mithalten.": "Blixtsnabbt! Det kan nästan ingen matcha.",
+"Sehr gut – deutlich schneller als die meisten.": "Mycket bra – klart snabbare än de flesta.",
+"Gut! Genau im typischen Bereich.": "Bra! Precis inom det typiska intervallet.",
+"Solide. Mit etwas Übung geht da noch was.": "Stabilt. Med lite övning går det att bli bättre.",
+"Ganz entspannt. Vielleicht erst mal einen Kaffee?": "Väldigt avslappnat. Kanske en kopp kaffe först?"
+}
+};</script>
+<script src="/entdecken/sprache.js"></script>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script>
 <script>document.querySelectorAll('.mail').forEach(function(e){var a=e.dataset.u+'@'+e.dataset.d;e.textContent=a;if(e.tagName==='A')e.href='mailto:'+a})</script>
 <script>(function(){var j=new Date().getFullYear();document.querySelectorAll('.jahr').forEach(function(e){e.textContent=j});document.querySelectorAll('.stand').forEach(function(e){if(Date.now()-new Date(e.dataset.datum)>60*864e5)e.hidden=true})})()</script>
@@ -117,7 +178,7 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
 
   for(var i=0;i<RUNDEN;i++){var s=document.createElement('span');s.textContent='–';rundenBox.appendChild(s)}
   function zeigeRunden(){rundenBox.querySelectorAll('span').forEach(function(s,i){s.textContent=zeiten[i]?zeiten[i]+' ms':'–';s.classList.toggle('voll',!!zeiten[i])})}
-  function setze(z,g,k){zustand=z;feld.className='feld '+z;gross.textContent=g;klein.textContent=k}
+  function setze(z,g,k){zustand=z;feld.className='feld '+z;gross.textContent=window.t(g);klein.textContent=k?window.t(k):k}
 
   function warte(){
     setze('warten','Warte …','Erst tippen, wenn es grün wird');
@@ -136,7 +197,7 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
       var ms=Math.max(1,Math.round(zeitpunkt-gruen));
       zeiten.push(ms);zeigeRunden();
       if(zeiten.length>=RUNDEN){setze('ergebnis',ms+' ms','Fertig! Deine Auswertung steht unten.');werte()}
-      else setze('ergebnis',ms+' ms','Runde '+zeiten.length+' von '+RUNDEN+' · Tippen für die nächste');
+      else setze('ergebnis',ms+' ms',window.t('Runde {r} von {n} · Tippen für die nächste',{r:zeiten.length,n:RUNDEN}));
     }
   }
   // Zeitstempel des Ereignisses nutzen – das ist genauer als der Moment, in dem der Code läuft
@@ -155,7 +216,7 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
     document.getElementById('beste').textContent=beste+' ms';
     document.getElementById('rekord').textContent=rekord+' ms';
     var u=schnitt<200?'Blitzschnell! Da kann kaum jemand mithalten.':schnitt<250?'Sehr gut – deutlich schneller als die meisten.':schnitt<300?'Gut! Genau im typischen Bereich.':schnitt<370?'Solide. Mit etwas Übung geht da noch was.':'Ganz entspannt. Vielleicht erst mal einen Kaffee?';
-    document.getElementById('urteil').textContent=u;
+    document.getElementById('urteil').textContent=window.t(u);
     document.getElementById('marke').style.left=Math.max(0,Math.min(100,(schnitt-150)/300*100))+'%';
     auswertung.hidden=false;
   }

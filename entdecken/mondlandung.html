@@ -76,7 +76,7 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
 <header><div class="kopf"><img src="/logo.svg" alt=""><div><h1>Mondlandung</h1><p>Setz die Landefähre sanft auf – bevor der Treibstoff ausgeht.</p></div></div></header>
 <div class="inhalt">
   <a class="zurueck" href="/entdecken/">← Zur Übersicht</a>
-  <p>Die Mondfähre fällt mit Mondschwerkraft – auf „Normal“ in Echtzeit, auf „Leicht“ etwas langsamer, auf „Schwer“ schneller und mit strengeren Grenzen. Bremse mit dem Triebwerk, richte sie gerade aus und setze sanft auf einer der markierten Landeflächen auf. Kleine Flächen bringen mehr Punkte. Mit jeder geschafften Landung gibt es etwas weniger Treibstoff.</p>
+  <p data-t="intro">Die Mondfähre fällt mit Mondschwerkraft – auf „Normal“ in Echtzeit, auf „Leicht“ etwas langsamer, auf „Schwer“ schneller und mit strengeren Grenzen. Bremse mit dem Triebwerk, richte sie gerade aus und setze sanft auf einer der markierten Landeflächen auf. Kleine Flächen bringen mehr Punkte. Mit jeder geschafften Landung gibt es etwas weniger Treibstoff.</p>
   <div class="karte spielkarte">
     <div class="buehne">
       <canvas id="spiel" width="720" height="480" role="img" aria-label="Spielfeld mit Mondlandschaft und Landefähre"></canvas>
@@ -97,10 +97,95 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
       <button class="knopf schub" data-taste="schub" aria-label="Triebwerk">▲ Schub</button>
       <button class="knopf leise" data-taste="rechts" aria-label="Nach rechts drehen">⟳</button>
     </div>
-    <p class="hinweis steuerhilfe">Tastatur: ↑ oder W = Schub, ← → oder A / D = drehen, P = Pause. Alle Schwierigkeiten nutzen die Mondschwerkraft; sie unterscheiden sich in Spieltempo, Anfangsschwung, Treibstoff und erlaubter Landegeschwindigkeit. Am Handy die Knöpfe unter dem Spielfeld. Rekorde gibt es je Schwierigkeit; sie gelten nur, solange die Seite offen ist.</p>
+    <p class="hinweis steuerhilfe" data-t="hilfe">Tastatur: ↑ oder W = Schub, ← → oder A / D = drehen, P = Pause. Alle Schwierigkeiten nutzen die Mondschwerkraft; sie unterscheiden sich in Spieltempo, Anfangsschwung, Treibstoff und erlaubter Landegeschwindigkeit. Am Handy die Knöpfe unter dem Spielfeld. Rekorde gibt es je Schwierigkeit; sie gelten nur, solange die Seite offen ist.</p>
   </div>
 </div>
 <footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-24"> · Stand: 24.11.2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Impressum</a><a href="https://apps.rutoso.de/datenschutz.html">Datenschutz</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Nutzungsbedingungen</a></footer>
+<script>window.TEXTE={
+"en": {
+"Mondlandung · RuToSo": "Moon landing · RuToSo",
+"Mondlandung": "Moon landing",
+"Ein kleines Browserspiel: Lande die Mondfähre sanft auf einer Landefläche, bevor der Treibstoff ausgeht.": "A small browser game: land the lunar module gently on a landing pad before the fuel runs out.",
+"Setz die Landefähre sanft auf – bevor der Treibstoff ausgeht.": "Set the lander down gently – before the fuel runs out.",
+"intro": "The lunar module falls with lunar gravity – in real time on “Normal”, a bit slower on “Easy”, faster and with stricter limits on “Hard”. Brake with the engine, keep it upright and touch down gently on one of the marked landing pads. Small pads score more points. With every successful landing you get a little less fuel.",
+"Spielfeld mit Mondlandschaft und Landefähre": "Game area with lunar landscape and lander",
+"Wähle eine Schwierigkeit und setz die Fähre sanft auf.": "Choose a difficulty and set the lander down gently.",
+"Leicht": "Easy",
+"Normal": "Normal",
+"Schwer": "Hard",
+"▶ Start": "▶ Start",
+"Nach links drehen": "Turn left",
+"Triebwerk": "Engine",
+"▲ Schub": "▲ Thrust",
+"Nach rechts drehen": "Turn right",
+"hilfe": "Keyboard: ↑ or W = thrust, ← → or A / D = rotate, P = pause. All difficulties use lunar gravity; they differ in game speed, initial drift, fuel and allowed landing speed. On a phone, use the buttons below the game. Records are kept per difficulty; they only last while the page is open.",
+"Landen mit höchstens {v} m/s nach unten, {h} m/s zur Seite und {w}° Neigung · Punkte ×{f}": "Land at no more than {v} m/s downwards, {h} m/s sideways and {w}° tilt · points ×{f}",
+" · Rekord: {r}": " · record: {r}",
+"Gelandet!": "Landed!",
+"+{g} Punkte (×{m} Fläche) · Gesamt: {p}": "+{g} points (×{m} pad) · total: {p}",
+"Nächste Landung ▶": "Next landing ▶",
+"Daneben – nur auf den markierten Flächen landen.": "Missed – only land on the marked pads.",
+"Zu schnell nach unten ({v} m/s).": "Too fast downwards ({v} m/s).",
+"Zu schnell zur Seite ({v} m/s).": "Too fast sideways ({v} m/s).",
+"Zu schief aufgesetzt.": "Touched down at too much of an angle.",
+"Neuer Rekord!": "New record!",
+"Bruchlandung": "Crash landing",
+"{p} Punkte in 1 Landung.": "{p} points in 1 landing.",
+"{p} Punkte in {n} Landungen.": "{p} points in {n} landings.",
+"↻ Neues Spiel": "↻ New game",
+"Pause": "Paused",
+"Die Fähre wartet in der Luft.": "The lander is waiting in mid-air.",
+"▶ Weiter": "▶ Continue",
+"Höhe": "Height",
+"Sinken": "Descent",
+"Seitlich": "Sideways",
+"Neigung": "Tilt",
+"Treibstoff": "Fuel",
+"Landung {s} · {p} Punkte": "Landing {s} · {p} points"
+},
+"sv": {
+"Mondlandung · RuToSo": "Månlandning · RuToSo",
+"Mondlandung": "Månlandning",
+"Ein kleines Browserspiel: Lande die Mondfähre sanft auf einer Landefläche, bevor der Treibstoff ausgeht.": "Ett litet webbläsarspel: landa månlandaren mjukt på en landningsplats innan bränslet tar slut.",
+"Setz die Landefähre sanft auf – bevor der Treibstoff ausgeht.": "Sätt ner landaren mjukt – innan bränslet tar slut.",
+"intro": "Månlandaren faller med månens dragningskraft – i realtid på ”Normal”, lite långsammare på ”Lätt”, snabbare och med strängare gränser på ”Svår”. Bromsa med motorn, håll den rak och sätt ner den mjukt på en av de markerade landningsplatserna. Små platser ger fler poäng. Med varje lyckad landning får du lite mindre bränsle.",
+"Spielfeld mit Mondlandschaft und Landefähre": "Spelplan med månlandskap och landare",
+"Wähle eine Schwierigkeit und setz die Fähre sanft auf.": "Välj svårighetsgrad och sätt ner landaren mjukt.",
+"Leicht": "Lätt",
+"Normal": "Normal",
+"Schwer": "Svår",
+"▶ Start": "▶ Starta",
+"Nach links drehen": "Vrid åt vänster",
+"Triebwerk": "Motor",
+"▲ Schub": "▲ Dragkraft",
+"Nach rechts drehen": "Vrid åt höger",
+"hilfe": "Tangentbord: ↑ eller W = dragkraft, ← → eller A / D = vrid, P = paus. Alla svårighetsgrader använder månens dragningskraft; de skiljer sig i spelhastighet, startfart, bränsle och tillåten landningshastighet. På mobilen använder du knapparna under spelplanen. Rekord sparas per svårighetsgrad; de gäller bara så länge sidan är öppen.",
+"Landen mit höchstens {v} m/s nach unten, {h} m/s zur Seite und {w}° Neigung · Punkte ×{f}": "Landa med högst {v} m/s nedåt, {h} m/s i sidled och {w}° lutning · poäng ×{f}",
+" · Rekord: {r}": " · rekord: {r}",
+"Gelandet!": "Landat!",
+"+{g} Punkte (×{m} Fläche) · Gesamt: {p}": "+{g} poäng (×{m} plats) · totalt: {p}",
+"Nächste Landung ▶": "Nästa landning ▶",
+"Daneben – nur auf den markierten Flächen landen.": "Miss – landa bara på de markerade platserna.",
+"Zu schnell nach unten ({v} m/s).": "För snabbt nedåt ({v} m/s).",
+"Zu schnell zur Seite ({v} m/s).": "För snabbt i sidled ({v} m/s).",
+"Zu schief aufgesetzt.": "Landade för snett.",
+"Neuer Rekord!": "Nytt rekord!",
+"Bruchlandung": "Kraschlandning",
+"{p} Punkte in 1 Landung.": "{p} poäng på 1 landning.",
+"{p} Punkte in {n} Landungen.": "{p} poäng på {n} landningar.",
+"↻ Neues Spiel": "↻ Nytt spel",
+"Pause": "Paus",
+"Die Fähre wartet in der Luft.": "Landaren väntar i luften.",
+"▶ Weiter": "▶ Fortsätt",
+"Höhe": "Höjd",
+"Sinken": "Sjunk",
+"Seitlich": "Sidled",
+"Neigung": "Lutning",
+"Treibstoff": "Bränsle",
+"Landung {s} · {p} Punkte": "Landning {s} · {p} poäng"
+}
+};</script>
+<script src="/entdecken/sprache.js"></script>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script>
 <script>document.querySelectorAll('.mail').forEach(function(e){var a=e.dataset.u+'@'+e.dataset.d;e.textContent=a;if(e.tagName==='A')e.href='mailto:'+a})</script>
 <script>(function(){var j=new Date().getFullYear();document.querySelectorAll('.jahr').forEach(function(e){e.textContent=j});document.querySelectorAll('.stand').forEach(function(e){if(Date.now()-new Date(e.dataset.datum)>60*864e5)e.hidden=true})})()</script>
@@ -123,7 +208,7 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
   function waehle(name){
     art=ARTEN[name];TANK=art.tank;MAX_V=art.v/M;MAX_H=art.h/M;MAX_W=art.w*Math.PI/180;
     document.querySelectorAll('[data-art]').forEach(function(k){var ja=k.dataset.art===name;k.classList.toggle('leise',!ja);k.setAttribute('aria-checked',ja)});
-    document.getElementById('grenzen').textContent='Landen mit höchstens '+zahl(art.v)+' m/s nach unten, '+zahl(art.h)+' m/s zur Seite und '+art.w+'° Neigung · Punkte ×'+art.faktor+(rekord[name]?' · Rekord: '+rekord[name]:'');
+    document.getElementById('grenzen').textContent=window.t('Landen mit höchstens {v} m/s nach unten, {h} m/s zur Seite und {w}° Neigung · Punkte ×{f}',{v:zahl(art.v),h:zahl(art.h),w:art.w,f:art.faktor})+(rekord[name]?window.t(' · Rekord: {r}',{r:rekord[name]}):'');
   }
   var f,boden,flaechen=[],funken=[],stufe,punkte,rekord={},zustand='menue',pause=false,letzt=0,tasten={};
 
@@ -191,18 +276,18 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
       f.y=platz.y-12;f.an=false;zustand='gelandet';
       var gewinn=Math.round((50+f.tank/8)*platz.mal*art.faktor/2);punkte+=gewinn;
       boom(f.x,platz.y,'#F5C330',18,60);
-      melde('Gelandet!','+'+gewinn+' Punkte (×'+platz.mal+' Fläche) · Gesamt: '+punkte,'Nächste Landung ▶',false);
+      melde(window.t('Gelandet!'),window.t('+{g} Punkte (×{m} Fläche) · Gesamt: {p}',{g:gewinn,m:platz.mal,p:punkte}),window.t('Nächste Landung ▶'),false);
     }else{
       zustand='kaputt';boom(f.x,f.y,'#F5C330',40);boom(f.x,f.y,'#B5B0A8',30);
-      var grund=!platz?'Daneben – nur auf den markierten Flächen landen.':Math.abs(f.vy)>MAX_V?'Zu schnell nach unten ('+zahl(f.vy*M)+' m/s).':Math.abs(f.vx)>MAX_H?'Zu schnell zur Seite ('+zahl(Math.abs(f.vx)*M)+' m/s).':'Zu schief aufgesetzt.';
+      var grund=!platz?window.t('Daneben – nur auf den markierten Flächen landen.'):Math.abs(f.vy)>MAX_V?window.t('Zu schnell nach unten ({v} m/s).',{v:zahl(f.vy*M)}):Math.abs(f.vx)>MAX_H?window.t('Zu schnell zur Seite ({v} m/s).',{v:zahl(Math.abs(f.vx)*M)}):window.t('Zu schief aufgesetzt.');
       var alt=rekord[art.name.toLowerCase()]||0,neuR=punkte>alt;if(neuR)rekord[art.name.toLowerCase()]=punkte;
       setTimeout(function(){
-        melde(neuR?'Neuer Rekord!':'Bruchlandung',grund+' '+(punkte?punkte+' Punkte in '+(stufe-1)+' Landung'+(stufe===2?'':'en')+'.':''),'↻ Neues Spiel',true);
+        melde(window.t(neuR?'Neuer Rekord!':'Bruchlandung'),grund+' '+(punkte?window.t(stufe===2?'{p} Punkte in 1 Landung.':'{p} Punkte in {n} Landungen.',{p:punkte,n:stufe-1}):''),window.t('↻ Neues Spiel'),true);
         waehle(art.name.toLowerCase());
       },700);
     }
   }
-  function zahl(x){return x.toLocaleString('de-DE',{minimumFractionDigits:1,maximumFractionDigits:1})}
+  function zahl(x){return x.toLocaleString(SPRACHE.LOC,{minimumFractionDigits:1,maximumFractionDigits:1})}
   function melde(t,x,k,wahl){titel.textContent=t;text.textContent=x;startK.textContent=k;document.getElementById('arten').hidden=!wahl;document.getElementById('grenzen').hidden=!wahl;ueber.hidden=false}
 
   function zeichneFaehre(){
@@ -230,14 +315,14 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
     ];
     cx.font='600 14px system-ui,sans-serif';cx.textAlign='left';
     werte.forEach(function(w,i){
-      cx.fillStyle='#9AABBD';cx.fillText(w[0],14,24+i*20);
+      cx.fillStyle='#9AABBD';cx.fillText(window.t(w[0]),14,24+i*20);
       cx.fillStyle=i&&!w[2]?'#E8875F':i?'#6FCF97':'#E8EEF4';cx.fillText(w[1],84,24+i*20);
     });
-    cx.textAlign='right';cx.fillStyle='#9AABBD';cx.fillText('Treibstoff',B-14,24);
+    cx.textAlign='right';cx.fillStyle='#9AABBD';cx.fillText(window.t('Treibstoff'),B-14,24);
     var anteil=f.tank/TANK;cx.fillStyle='#263646';cx.fillRect(B-134,32,120,8);
     cx.fillStyle=anteil>.2?'#F5C330':'#E8875F';cx.fillRect(B-134,32,120*anteil,8);
-    cx.fillStyle='#E8EEF4';cx.fillText('Landung '+stufe+' · '+punkte+' Punkte',B-14,62);
-    cx.fillStyle='#9AABBD';cx.font='13px system-ui,sans-serif';cx.fillText(art.name,B-14,80);
+    cx.fillStyle='#E8EEF4';cx.fillText(window.t('Landung {s} · {p} Punkte',{s:stufe,p:punkte}),B-14,62);
+    cx.fillStyle='#9AABBD';cx.font='13px system-ui,sans-serif';cx.fillText(window.t(art.name),B-14,80);
   }
   function zeichne(){
     cx.fillStyle='#05090F';cx.fillRect(0,0,B,H);
@@ -271,7 +356,7 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
   };
   function pausiere(an){
     if(zustand!=='flug')return;pause=an;
-    if(an)melde('Pause','Die Fähre wartet in der Luft.','▶ Weiter',false);else ueber.hidden=true;
+    if(an)melde(window.t('Pause'),window.t('Die Fähre wartet in der Luft.'),window.t('▶ Weiter'),false);else ueber.hidden=true;
   }
   var belegung={ArrowUp:'schub',KeyW:'schub',Space:'schub',ArrowLeft:'links',KeyA:'links',ArrowRight:'rechts',KeyD:'rechts'};
   addEventListener('keydown',function(e){

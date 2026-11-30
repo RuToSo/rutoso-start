@@ -81,13 +81,62 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
     </div>
     <div class="steuerung">
       <p><b>Steuerung</b></p>
-      <p>Tastatur: ← → oder A / D<br>Handy: Finger auf dem Spielfeld hin und her ziehen<br>Maus: Raumschiff folgt dem Zeiger</p>
+      <p data-t="steuerung">Tastatur: ← → oder A / D<br>Handy: Finger auf dem Spielfeld hin und her ziehen<br>Maus: Raumschiff folgt dem Zeiger</p>
       <p>P oder Esc: Pause</p>
       <p class="hinweis">Der Rekord gilt nur, solange die Seite offen ist – gespeichert wird nichts.</p>
     </div>
   </div>
 </div>
 <footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-24"> · Stand: 24.11.2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Impressum</a><a href="https://apps.rutoso.de/datenschutz.html">Datenschutz</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Nutzungsbedingungen</a></footer>
+<script>window.TEXTE={
+"en": {
+"Asteroidenfeld · RuToSo": "Asteroid field · RuToSo",
+"Asteroidenfeld": "Asteroid field",
+"Ein kleines Browserspiel: Steuere dein Raumschiff durchs Asteroidenfeld, weich den Brocken aus und sammle Sterne.": "A small browser game: steer your spaceship through the asteroid field, dodge the rocks and collect stars.",
+"Ein kleines Spiel für zwischendurch.": "A small game for in between.",
+"Steuere dein Raumschiff durchs Asteroidenfeld. Weich den Brocken aus und sammle die gelben Sterne ein. Je länger du durchhältst, desto dichter wird es.": "Steer your spaceship through the asteroid field. Dodge the rocks and collect the yellow stars. The longer you last, the denser it gets.",
+"Spielfeld": "Game area",
+"Drei Leben. Jeder Stern bringt 25 Punkte.": "Three lives. Every star is worth 25 points.",
+"▶ Spiel starten": "▶ Start game",
+"Steuerung": "Controls",
+"steuerung": "Keyboard: ← → or A / D<br>Phone: drag your finger left and right on the game area<br>Mouse: the spaceship follows the pointer",
+"P oder Esc: Pause": "P or Esc: pause",
+"Der Rekord gilt nur, solange die Seite offen ist – gespeichert wird nichts.": "The record only lasts while the page is open – nothing is stored.",
+"Neuer Rekord!": "New record!",
+"Erwischt!": "Hit!",
+"{p} Punkte": "{p} points",
+" · Rekord: {r}": " · record: {r}",
+"↻ Noch mal": "↻ Again",
+"Pause": "Paused",
+"{p} Punkte bisher": "{p} points so far",
+"▶ Weiter": "▶ Continue",
+"Rekord: {r}": "Record: {r}"
+},
+"sv": {
+"Asteroidenfeld · RuToSo": "Asteroidfält · RuToSo",
+"Asteroidenfeld": "Asteroidfält",
+"Ein kleines Browserspiel: Steuere dein Raumschiff durchs Asteroidenfeld, weich den Brocken aus und sammle Sterne.": "Ett litet webbläsarspel: styr ditt rymdskepp genom asteroidfältet, väj för stenarna och samla stjärnor.",
+"Ein kleines Spiel für zwischendurch.": "Ett litet spel för stunden.",
+"Steuere dein Raumschiff durchs Asteroidenfeld. Weich den Brocken aus und sammle die gelben Sterne ein. Je länger du durchhältst, desto dichter wird es.": "Styr ditt rymdskepp genom asteroidfältet. Väj för stenarna och samla de gula stjärnorna. Ju längre du håller ut, desto tätare blir det.",
+"Spielfeld": "Spelplan",
+"Drei Leben. Jeder Stern bringt 25 Punkte.": "Tre liv. Varje stjärna ger 25 poäng.",
+"▶ Spiel starten": "▶ Starta spelet",
+"Steuerung": "Styrning",
+"steuerung": "Tangentbord: ← → eller A / D<br>Mobil: dra fingret fram och tillbaka på spelplanen<br>Mus: rymdskeppet följer pekaren",
+"P oder Esc: Pause": "P eller Esc: paus",
+"Der Rekord gilt nur, solange die Seite offen ist – gespeichert wird nichts.": "Rekordet gäller bara så länge sidan är öppen – ingenting sparas.",
+"Neuer Rekord!": "Nytt rekord!",
+"Erwischt!": "Träffad!",
+"{p} Punkte": "{p} poäng",
+" · Rekord: {r}": " · rekord: {r}",
+"↻ Noch mal": "↻ Igen",
+"Pause": "Paus",
+"{p} Punkte bisher": "{p} poäng hittills",
+"▶ Weiter": "▶ Fortsätt",
+"Rekord: {r}": "Rekord: {r}"
+}
+};</script>
+<script src="/entdecken/sprache.js"></script>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script>
 <script>document.querySelectorAll('.mail').forEach(function(e){var a=e.dataset.u+'@'+e.dataset.d;e.textContent=a;if(e.tagName==='A')e.href='mailto:'+a})</script>
 <script>(function(){var j=new Date().getFullYear();document.querySelectorAll('.jahr').forEach(function(e){e.textContent=j});document.querySelectorAll('.stand').forEach(function(e){if(Date.now()-new Date(e.dataset.datum)>60*864e5)e.hidden=true})})()</script>
@@ -167,9 +216,9 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
     funken.forEach(function(f){cx.globalAlpha=Math.max(0,f.t);cx.fillStyle=f.f;cx.fillRect(f.x,f.y,3,3)});cx.globalAlpha=1;
     if(leben>0)zeichneSchiff();
     // Anzeige
-    cx.fillStyle='#E8EEF4';cx.font='600 20px system-ui,sans-serif';cx.textAlign='left';cx.fillText(Math.floor(punkte)+' Punkte',14,30);
+    cx.fillStyle='#E8EEF4';cx.font='600 20px system-ui,sans-serif';cx.textAlign='left';cx.fillText(window.t('{p} Punkte',{p:Math.floor(punkte)}),14,30);
     cx.textAlign='right';cx.fillStyle='#4C9BE8';cx.fillText('♥'.repeat(Math.max(0,leben)),B-14,30);
-    if(rekord){cx.fillStyle='#9AABBD';cx.font='14px system-ui,sans-serif';cx.fillText('Rekord: '+rekord,B-14,52)}
+    if(rekord){cx.fillStyle='#9AABBD';cx.font='14px system-ui,sans-serif';cx.fillText(window.t('Rekord: {r}',{r:rekord}),B-14,52)}
   }
 
   function schleife(t){
@@ -181,13 +230,13 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
   function starte(){neu();laeuft=true;pause=false;ueber.hidden=true;cv.focus()}
   function ende(){
     laeuft=false;var p=Math.floor(punkte),neuR=p>rekord;if(neuR)rekord=p;
-    titel.textContent=neuR?'Neuer Rekord!':'Erwischt!';
-    text.textContent=p+' Punkte'+(neuR?'':' · Rekord: '+rekord);
-    startK.textContent='↻ Noch mal';ueber.hidden=false;
+    titel.textContent=window.t(neuR?'Neuer Rekord!':'Erwischt!');
+    text.textContent=window.t('{p} Punkte',{p:p})+(neuR?'':window.t(' · Rekord: {r}',{r:rekord}));
+    startK.textContent=window.t('↻ Noch mal');ueber.hidden=false;
   }
   function pausiere(an){
     if(!laeuft)return;pause=an;ueber.hidden=!an;
-    if(an){titel.textContent='Pause';text.textContent=Math.floor(punkte)+' Punkte bisher';startK.textContent='▶ Weiter'}
+    if(an){titel.textContent=window.t('Pause');text.textContent=window.t('{p} Punkte bisher',{p:Math.floor(punkte)});startK.textContent=window.t('▶ Weiter')}
   }
   startK.onclick=function(){if(laeuft&&pause)pausiere(false);else starte()};
 

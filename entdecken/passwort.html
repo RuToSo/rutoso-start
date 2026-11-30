@@ -73,7 +73,7 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
 <header><div class="kopf"><img src="/logo.svg" alt=""><div><h1>Passwort-Generator</h1><p>Sichere Passwörter, erzeugt nur auf deinem Gerät.</p></div></div></header>
 <div class="inhalt">
   <a class="zurueck" href="/entdecken/">← Zur Übersicht</a>
-  <p>Ein gutes Passwort ist lang und zufällig. Dieser Generator nutzt den Zufallsgenerator deines Browsers, der auch für Verschlüsselung gedacht ist. Das Passwort entsteht nur auf deinem Gerät, es wird nichts gespeichert und nichts übertragen.</p>
+  <p data-t="intro">Ein gutes Passwort ist lang und zufällig. Dieser Generator nutzt den Zufallsgenerator deines Browsers, der auch für Verschlüsselung gedacht ist. Das Passwort entsteht nur auf deinem Gerät, es wird nichts gespeichert und nichts übertragen.</p>
 
   <div class="karte">
     <div class="modus" role="tablist">
@@ -118,13 +118,110 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
   <p class="hinweis">Die Schätzung der Knackzeit geht von einem Angreifer aus, der zehn Milliarden Versuche pro Sekunde schafft. Sie ist eine grobe Orientierung, keine Garantie.</p>
 </div>
 <footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-24"> · Stand: 24.11.2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Impressum</a><a href="https://apps.rutoso.de/datenschutz.html">Datenschutz</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Nutzungsbedingungen</a></footer>
+<script>window.TEXTE={
+"en": {
+"Passwort-Generator · RuToSo": "Password generator · RuToSo",
+"Passwort-Generator": "Password generator",
+"Sichere Passwörter, erzeugt nur auf deinem Gerät.": "Strong passwords, generated only on your device.",
+"intro": "A good password is long and random. This generator uses your browser’s random number generator, which is also meant for encryption. The password is created only on your device; nothing is stored and nothing is sent.",
+"Passwort": "Password",
+"Passsatz": "Passphrase",
+"↻ Neu": "↻ New",
+"Kopieren": "Copy",
+"✓ Kopiert": "✓ Copied",
+"Bitte markieren": "Please select it",
+"Länge:": "Length:",
+"Großbuchstaben": "Upper case",
+"Kleinbuchstaben": "Lower case",
+"Ziffern": "Digits",
+"Sonderzeichen": "Symbols",
+"Verwechselbare weglassen (I, l, 1, O, 0)": "Leave out look-alikes (I, l, 1, O, 0)",
+"Wörter:": "Words:",
+"Trennzeichen": "Separator",
+"Bindestrich": "Hyphen",
+"Punkt": "Full stop",
+"Leerzeichen": "Space",
+"Unterstrich": "Underscore",
+"Eine Zahl anhängen": "Add a number",
+"Worauf es ankommt": "What matters",
+"Länge schlägt Komplexität.": "Length beats complexity.",
+"Jedes zusätzliche Zeichen macht ein Passwort um ein Vielfaches schwerer zu erraten. 16 Zeichen und mehr sind eine gute Wahl.": "Every extra character makes a password many times harder to guess. 16 characters or more is a good choice.",
+"Für jedes Konto ein eigenes.": "A separate one for every account.",
+"Wird ein Dienst gehackt, sind sonst gleich alle Konten offen. Ein Passwort-Manager merkt sich die vielen Passwörter für dich.": "Otherwise, if one service is hacked, all your accounts are open. A password manager remembers all those passwords for you.",
+"Passsätze zum Merken.": "Passphrases to remember.",
+"Für Passwörter, die du tippen musst – etwa für den Passwort-Manager selbst – sind mehrere zufällige Wörter leichter zu merken und trotzdem stark.": "For passwords you have to type – such as the one for the password manager itself – several random words are easier to remember and still strong. (The words here are German.)",
+"Die Schätzung der Knackzeit geht von einem Angreifer aus, der zehn Milliarden Versuche pro Sekunde schafft. Sie ist eine grobe Orientierung, keine Garantie.": "The cracking-time estimate assumes an attacker who manages ten billion guesses per second. It is a rough guide, not a guarantee.",
+"sofort": "instantly",
+"unter einer Stunde": "under an hour",
+"wenige Stunden": "a few hours",
+"einige Tage bis Monate": "days to months",
+"rund {n} Jahre": "about {n} years",
+"Tausende Jahre": "thousands of years",
+"Millionen Jahre": "millions of years",
+"Milliarden Jahre": "billions of years",
+"länger, als das Universum alt ist": "longer than the universe has existed",
+"Schwach": "Weak",
+"Ordentlich": "Fair",
+"Stark": "Strong",
+"Sehr stark": "Very strong",
+"{s} · etwa {b} Bit Zufall · Knackzeit: {k}": "{s} · about {b} bits of randomness · time to crack: {k}"
+},
+"sv": {
+"Passwort-Generator · RuToSo": "Lösenordsgenerator · RuToSo",
+"Passwort-Generator": "Lösenordsgenerator",
+"Sichere Passwörter, erzeugt nur auf deinem Gerät.": "Säkra lösenord, skapade bara på din enhet.",
+"intro": "Ett bra lösenord är långt och slumpmässigt. Den här generatorn använder webbläsarens slumptalsgenerator, som också är avsedd för kryptering. Lösenordet skapas bara på din enhet; ingenting sparas och ingenting skickas.",
+"Passwort": "Lösenord",
+"Passsatz": "Lösenfras",
+"↻ Neu": "↻ Nytt",
+"Kopieren": "Kopiera",
+"✓ Kopiert": "✓ Kopierat",
+"Bitte markieren": "Markera det",
+"Länge:": "Längd:",
+"Großbuchstaben": "Versaler",
+"Kleinbuchstaben": "Gemener",
+"Ziffern": "Siffror",
+"Sonderzeichen": "Specialtecken",
+"Verwechselbare weglassen (I, l, 1, O, 0)": "Utelämna förväxlingsbara (I, l, 1, O, 0)",
+"Wörter:": "Ord:",
+"Trennzeichen": "Skiljetecken",
+"Bindestrich": "Bindestreck",
+"Punkt": "Punkt",
+"Leerzeichen": "Mellanslag",
+"Unterstrich": "Understreck",
+"Eine Zahl anhängen": "Lägg till en siffra",
+"Worauf es ankommt": "Det här är viktigt",
+"Länge schlägt Komplexität.": "Längd slår komplexitet.",
+"Jedes zusätzliche Zeichen macht ein Passwort um ein Vielfaches schwerer zu erraten. 16 Zeichen und mehr sind eine gute Wahl.": "Varje extra tecken gör ett lösenord mångdubbelt svårare att gissa. 16 tecken eller fler är ett bra val.",
+"Für jedes Konto ein eigenes.": "Ett eget för varje konto.",
+"Wird ein Dienst gehackt, sind sonst gleich alle Konten offen. Ein Passwort-Manager merkt sich die vielen Passwörter für dich.": "Annars står alla konton öppna om en tjänst blir hackad. En lösenordshanterare kommer ihåg alla lösenord åt dig.",
+"Passsätze zum Merken.": "Lösenfraser att minnas.",
+"Für Passwörter, die du tippen musst – etwa für den Passwort-Manager selbst – sind mehrere zufällige Wörter leichter zu merken und trotzdem stark.": "För lösenord som du måste skriva – till exempel till själva lösenordshanteraren – är flera slumpmässiga ord lättare att minnas och ändå starka. (Orden här är tyska.)",
+"Die Schätzung der Knackzeit geht von einem Angreifer aus, der zehn Milliarden Versuche pro Sekunde schafft. Sie ist eine grobe Orientierung, keine Garantie.": "Uppskattningen av knäcktiden utgår från en angripare som klarar tio miljarder försök per sekund. Den är en grov vägledning, ingen garanti.",
+"sofort": "direkt",
+"unter einer Stunde": "under en timme",
+"wenige Stunden": "några timmar",
+"einige Tage bis Monate": "några dagar till månader",
+"rund {n} Jahre": "cirka {n} år",
+"Tausende Jahre": "tusentals år",
+"Millionen Jahre": "miljontals år",
+"Milliarden Jahre": "miljarder år",
+"länger, als das Universum alt ist": "längre än universum har funnits",
+"Schwach": "Svagt",
+"Ordentlich": "Okej",
+"Stark": "Starkt",
+"Sehr stark": "Mycket starkt",
+"{s} · etwa {b} Bit Zufall · Knackzeit: {k}": "{s} · cirka {b} bitar slump · knäcktid: {k}"
+}
+};</script>
+<script src="/entdecken/sprache.js"></script>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script>
 <script>document.querySelectorAll('.mail').forEach(function(e){var a=e.dataset.u+'@'+e.dataset.d;e.textContent=a;if(e.tagName==='A')e.href='mailto:'+a})</script>
 <script>(function(){var j=new Date().getFullYear();document.querySelectorAll('.jahr').forEach(function(e){e.textContent=j});document.querySelectorAll('.stand').forEach(function(e){if(Date.now()-new Date(e.dataset.datum)>60*864e5)e.hidden=true})})()</script>
 <script>
 (function(){
   var WOERTER=Array.from(new Set('Abend Adler Ahorn Akte Alpen Ampel Anker Apfel Arena Asche Atlas Auge Ausweg Bach Backe Bagger Bahn Balkon Ball Banane Bank Bauer Baum Becher Beere Berg Besen Biene Birne Blatt Blitz Blume Boden Bogen Boot Brett Brief Brille Brot Brunnen Buch Burg Butter Dach Dackel Damm Daumen Decke Delfin Deich Dose Drache Dschungel Duft Dusche Ecke Eiche Eimer Eis Elch Ende Engel Ente Erbse Erde Esel Eule Fabrik Faden Fahne Falke Farbe Feder Feld Fenster Ferien Fest Feuer Fisch Flagge Flasche Floss Fluss Flut Fohlen Forst Frosch Fuchs Funke Gabel Garten Gast Geige Geld Gipfel Glas Glocke Gold Gras Gurke Hafen Hagel Hammer Hand Harfe Hase Haus Hecke Heft Held Helm Hemd Herbst Herz Himmel Hirsch Hof Honig Horn Hose Hotel Hund Hut Igel Insel Jacke Jahr Joghurt Kaffee Kamel Kamm Kanal Kanne Kante Karte Kasse Katze Kegel Keller Kerze Kessel Kette Kiesel Kino Kirche Kissen Kiste Klee Knopf Koch Koffer Komet Korb Kran Kranich Krone Kuchen Kugel Lager Lampe Land Laterne Laub Leiter Licht Lineal Linse Loch Locke Luchs Luft Lupe Magnet Mantel Markt Maus Meer Mehl Messer Milch Minze Mond Moor Motor Mantel Mulde Muschel Nadel Nebel Nest Netz Nudel Ofen Ohr Onkel Orgel Otter Paket Palme Papier Pfanne Pfeffer Pferd Pflaume Pilz Pinsel Planet Platz Pony Post Puppe Quelle Rabe Radio Rakete Rasen Raupe Regen Reh Reifen Riese Ring Rock Rose Rucksack Ruder Sack Salat Salz Sand Sattel Schaf Schal Schiff Schloss Schnee Schrank Schuh Seife Seil Sessel Sofa Sonne Spiegel Stern Stiefel Stift Stuhl Sturm Suppe Tafel Tanne Tasche Tasse Teich Teller Tiger Tisch Tomate Tor Traum Treppe Tulpe Turm Uhr Ufer Ulme Vase Vogel Vulkan Waage Wagen Wald Wal Wand Wasser Watte Welle Wiese Wind Winter Wolke Wolle Wurm Wurzel Zange Zebra Zelt Zimmer Zitrone Zucker Zug Zwerg Zwiebel'.split(' ')));
-  var $=function(id){return document.getElementById(id)};
+  var $=function(id){return document.getElementById(id)},T=window.t;
   // gleichverteilte Zufallszahl 0..n-1 (ohne Modulo-Verzerrung)
   function zufall(n){
     var grenze=Math.floor(4294967296/n)*n,b=new Uint32Array(1);
@@ -155,17 +252,17 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
   }
   function knackzeit(b){
     var s=Math.pow(2,b-1)/1e10,j=s/31557600;
-    if(s<1)return 'sofort';if(s<3600)return 'unter einer Stunde';if(s<86400)return 'wenige Stunden';
-    if(j<1)return 'einige Tage bis Monate';if(j<1000)return 'rund '+Math.round(j).toLocaleString('de-DE')+' Jahre';
-    if(j<1e6)return 'Tausende Jahre';if(j<1e9)return 'Millionen Jahre';if(j<1e12)return 'Milliarden Jahre';
-    return 'länger, als das Universum alt ist';
+    if(s<1)return T('sofort');if(s<3600)return T('unter einer Stunde');if(s<86400)return T('wenige Stunden');
+    if(j<1)return T('einige Tage bis Monate');if(j<1000)return T('rund {n} Jahre',{n:Math.round(j).toLocaleString(SPRACHE.LOC)});
+    if(j<1e6)return T('Tausende Jahre');if(j<1e9)return T('Millionen Jahre');if(j<1e12)return T('Milliarden Jahre');
+    return T('länger, als das Universum alt ist');
   }
   function erzeuge(){
     $('pw').textContent=modus==='zeichen'?zeichenPw():wortPw();
     var stufe=bits<50?['Schwach','#D9663F',25]:bits<70?['Ordentlich','#F5C330',55]:bits<90?['Stark','#4CA36B',80]:['Sehr stark','#2E8B57',100];
     $('balken').style.width=stufe[2]+'%';$('balken').style.background=stufe[1];
-    $('bewertung').textContent=stufe[0]+' · etwa '+Math.round(bits)+' Bit Zufall · Knackzeit: '+knackzeit(bits);
-    $('kopieren').textContent='Kopieren';
+    $('bewertung').textContent=T('{s} · etwa {b} Bit Zufall · Knackzeit: {k}',{s:T(stufe[0]),b:Math.round(bits),k:knackzeit(bits)});
+    $('kopieren').textContent=T('Kopieren');
   }
   function setzeModus(m){
     modus=m;
@@ -182,8 +279,8 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
   document.querySelectorAll('#opt-zeichen input[type=checkbox],#opt-woerter input,#trenner').forEach(function(e){e.onchange=erzeuge});
   $('kopieren').onclick=function(){
     var t=$('pw').textContent,k=this;
-    if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){k.textContent='✓ Kopiert'},function(){k.textContent='Bitte markieren'});
-    else k.textContent='Bitte markieren';
+    if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){k.textContent=T('✓ Kopiert')},function(){k.textContent=T('Bitte markieren')});
+    else k.textContent=T('Bitte markieren');
   };
   erzeuge();
 })();

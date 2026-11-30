@@ -89,9 +89,68 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
       <tbody id="liste"></tbody>
     </table>
   </div>
-  <p class="hinweis">Ansicht von der Nordhalbkugel – auf der Südhalbkugel steht der Mond auf dem Kopf. Alle Zeiten in der Zeitzone deines Geräts. Berechnet nach dem astronomischen Verfahren von Jean Meeus; die Zeiten stimmen auf wenige Minuten genau. Angaben ohne Gewähr.</p>
+  <p class="hinweis" data-t="hinweis">Ansicht von der Nordhalbkugel – auf der Südhalbkugel steht der Mond auf dem Kopf. Alle Zeiten in der Zeitzone deines Geräts. Berechnet nach dem astronomischen Verfahren von Jean Meeus; die Zeiten stimmen auf wenige Minuten genau. Angaben ohne Gewähr.</p>
 </div>
 <footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-24"> · Stand: 24.11.2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Impressum</a><a href="https://apps.rutoso.de/datenschutz.html">Datenschutz</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Nutzungsbedingungen</a></footer>
+<script>window.TEXTE={
+"en": {
+"Mondphase · RuToSo": "Moon phase · RuToSo",
+"Mondphase": "Moon phase",
+"Die aktuelle Mondphase, die Beleuchtung in Prozent und die Termine der nächsten Voll- und Neumonde.": "The current moon phase, how much of it is lit and the dates of the next full and new moons.",
+"Wie der Mond heute aussieht – und wann er wieder voll ist.": "What the moon looks like today – and when it will be full again.",
+"Darstellung der aktuellen Mondphase": "Picture of the current moon phase",
+"Beleuchtet": "Illuminated",
+"Mondalter": "Moon age",
+"Nächster Vollmond": "Next full moon",
+"Nächster Neumond": "Next new moon",
+"Die nächsten Vollmonde": "The next full moons",
+"Datum": "Date",
+"Uhrzeit": "Time",
+"In": "In",
+"hinweis": "View from the northern hemisphere – in the southern hemisphere the moon is upside down. All times in your device’s time zone. Calculated using the astronomical method of Jean Meeus; the times are accurate to within a few minutes. No guarantee of accuracy.",
+"Neumond": "New moon",
+"Zunehmende Sichel": "Waxing crescent",
+"Erstes Viertel": "First quarter",
+"Zunehmender Mond": "Waxing gibbous",
+"Vollmond": "Full moon",
+"Abnehmender Mond": "Waning gibbous",
+"Letztes Viertel": "Last quarter",
+"Abnehmende Sichel": "Waning crescent",
+"{n} Tage": "{n} days",
+"{n} Tag, ": "{n} day, ",
+"{n} Tage, ": "{n} days, ",
+"Noch {zeit} bis Vollmond": "{zeit} until full moon"
+},
+"sv": {
+"Mondphase · RuToSo": "Månfas · RuToSo",
+"Mondphase": "Månfas",
+"Die aktuelle Mondphase, die Beleuchtung in Prozent und die Termine der nächsten Voll- und Neumonde.": "Den aktuella månfasen, hur stor del som är upplyst och datumen för nästa full- och nymåne.",
+"Wie der Mond heute aussieht – und wann er wieder voll ist.": "Hur månen ser ut i dag – och när den blir full igen.",
+"Darstellung der aktuellen Mondphase": "Bild av den aktuella månfasen",
+"Beleuchtet": "Upplyst",
+"Mondalter": "Månens ålder",
+"Nächster Vollmond": "Nästa fullmåne",
+"Nächster Neumond": "Nästa nymåne",
+"Die nächsten Vollmonde": "De kommande fullmånarna",
+"Datum": "Datum",
+"Uhrzeit": "Tid",
+"In": "Om",
+"hinweis": "Sett från norra halvklotet – på södra halvklotet står månen upp och ner. Alla tider i din enhets tidszon. Beräknat med Jean Meeus astronomiska metod; tiderna stämmer på några minuter när. Uppgifterna lämnas utan garanti.",
+"Neumond": "Nymåne",
+"Zunehmende Sichel": "Tilltagande skära",
+"Erstes Viertel": "Första kvarteret",
+"Zunehmender Mond": "Tilltagande måne",
+"Vollmond": "Fullmåne",
+"Abnehmender Mond": "Avtagande måne",
+"Letztes Viertel": "Sista kvarteret",
+"Abnehmende Sichel": "Avtagande skära",
+"{n} Tage": "{n} dagar",
+"{n} Tag, ": "{n} dag, ",
+"{n} Tage, ": "{n} dagar, ",
+"Noch {zeit} bis Vollmond": "{zeit} kvar till fullmåne"
+}
+};</script>
+<script src="/entdecken/sprache.js"></script>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script>
 <script>document.querySelectorAll('.mail').forEach(function(e){var a=e.dataset.u+'@'+e.dataset.d;e.textContent=a;if(e.tagName==='A')e.href='mailto:'+a})</script>
 <script>(function(){var j=new Date().getFullYear();document.querySelectorAll('.jahr').forEach(function(e){e.textContent=j});document.querySelectorAll('.stand').forEach(function(e){if(Date.now()-new Date(e.dataset.datum)>60*864e5)e.hidden=true})})()</script>
@@ -119,6 +178,8 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
   function startK(ms){var jahr=1970+ms/(365.2425*864e5);return Math.floor((jahr-2000)*12.3685)-2}
 
   function phasenName(f){
+    var n=phasenName0(f);return t(n)}
+  function phasenName0(f){
     if(f<0.017||f>0.983)return 'Neumond';
     if(f<0.235)return 'Zunehmende Sichel';
     if(f<0.265)return 'Erstes Viertel';
@@ -153,11 +214,12 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
   }
 
   var tag={weekday:'short',day:'2-digit',month:'2-digit',year:'numeric'}, uhr={hour:'2-digit',minute:'2-digit'};
-  function datum(ms){var d=new Date(ms);return d.toLocaleDateString('de-DE',tag)+', '+d.toLocaleTimeString('de-DE',uhr)+' Uhr'}
+  var LOC=SPRACHE.LOC;
+  function datum(ms){var d=new Date(ms);return d.toLocaleDateString(LOC,tag)+', '+SPRACHE.uhrzeit(d)}
   function rest(ms){
     var s=Math.max(0,Math.floor(ms/1000)),t=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),sek=s%60;
     function z(n){return (n<10?'0':'')+n}
-    return (t?t+' Tag'+(t===1?'':'e')+', ':'')+z(h)+':'+z(m)+':'+z(sek);
+    return (t?window.t(t===1?'{n} Tag, ':'{n} Tage, ',{n:t}):'')+z(h)+':'+z(m)+':'+z(sek);
   }
 
   var nVoll,nNeu;
@@ -169,20 +231,20 @@ td.zahl,th.zahl{text-align:right;font-variant-numeric:tabular-nums}
     zeichne(f);
     document.getElementById('phase').textContent=phasenName(f);
     document.getElementById('licht').textContent=Math.round((1-Math.cos(2*Math.PI*f))/2*100)+' %';
-    document.getElementById('alter').textContent=((jetzt-vorher)/864e5).toLocaleString('de-DE',{maximumFractionDigits:1,minimumFractionDigits:1})+' Tage';
+    document.getElementById('alter').textContent=window.t('{n} Tage',{n:((jetzt-vorher)/864e5).toLocaleString(LOC,{maximumFractionDigits:1,minimumFractionDigits:1})});
     document.getElementById('voll').textContent=datum(nVoll);
     document.getElementById('neu').textContent=datum(nNeu);
     var zeilen='',kv=Math.floor(k)+0.5;if(mondzeit(kv)<=jetzt)kv++;
     for(var i=0;i<12;i++){
       var t=mondzeit(kv+i),d=new Date(t);
-      zeilen+='<tr><td>'+d.toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long',year:'numeric'})+'</td><td class="zahl">'+d.toLocaleTimeString('de-DE',uhr)+' Uhr</td><td class="zahl">'+Math.ceil((t-jetzt)/864e5)+' Tage</td></tr>';
+      zeilen+='<tr><td>'+d.toLocaleDateString(LOC,{weekday:'long',day:'numeric',month:'long',year:'numeric'})+'</td><td class="zahl">'+SPRACHE.uhrzeit(d)+'</td><td class="zahl">'+window.t('{n} Tage',{n:Math.ceil((t-jetzt)/864e5)})+'</td></tr>';
     }
     document.getElementById('liste').innerHTML=zeilen;
   }
   function uhrwerk(){
     var jetzt=Date.now();
     if(jetzt>=nVoll||jetzt>=nNeu)aktualisiere();
-    document.getElementById('countdown').textContent='Noch '+rest(nVoll-jetzt)+' bis Vollmond';
+    document.getElementById('countdown').textContent=t('Noch {zeit} bis Vollmond',{zeit:rest(nVoll-jetzt)});
   }
   aktualisiere();uhrwerk();setInterval(uhrwerk,1000);setInterval(aktualisiere,600000);
 })();

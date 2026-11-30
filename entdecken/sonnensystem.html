@@ -66,7 +66,7 @@ tr.erde td{font-weight:600}
 <header><div class="kopf"><img src="/logo.svg" alt=""><div><h1>Sonnensystem jetzt</h1><p>Die Planeten an ihrer echten Position – live berechnet.</p></div></div></header>
 <div class="inhalt">
   <a class="zurueck" href="/entdecken/">← Zur Übersicht</a>
-  <p>Wo stehen die acht Planeten in diesem Moment? Die Positionen werden direkt in deinem Browser aus den Bahndaten berechnet. Du kannst auch durch die Zeit springen, zu jedem Datum zwischen 1800 und 2050.</p>
+  <p data-t="intro">Wo stehen die acht Planeten in diesem Moment? Die Positionen werden direkt in deinem Browser aus den Bahndaten berechnet. Du kannst auch durch die Zeit springen, zu jedem Datum zwischen 1800 und 2050.</p>
   <div class="karte">
     <canvas id="bahn" width="900" height="900" role="img" aria-label="Draufsicht auf das Sonnensystem mit den aktuellen Positionen der Planeten"></canvas>
     <div class="knopfreihe">
@@ -85,9 +85,72 @@ tr.erde td{font-weight:600}
       <tbody id="tabelle"></tbody>
     </table>
   </div>
-  <p class="hinweis">Blick von oben auf die Ebene der Erdbahn; nach rechts zeigt die Richtung des Frühlingspunkts. Damit alle acht Planeten aufs Bild passen, sind die Abstände gestaucht (Wurzelmaßstab), die Richtungen stimmen aber. Grundlage sind die vereinfachten Bahnelemente der NASA/JPL (E. M. Standish), gültig von 1800 bis 2050. Für die Beobachtung reicht das völlig, für die Raumfahrt eher nicht. Angaben ohne Gewähr.</p>
+  <p class="hinweis" data-t="hinweis">Blick von oben auf die Ebene der Erdbahn; nach rechts zeigt die Richtung des Frühlingspunkts. Damit alle acht Planeten aufs Bild passen, sind die Abstände gestaucht (Wurzelmaßstab), die Richtungen stimmen aber. Grundlage sind die vereinfachten Bahnelemente der NASA/JPL (E. M. Standish), gültig von 1800 bis 2050. Für die Beobachtung reicht das völlig, für die Raumfahrt eher nicht. Angaben ohne Gewähr.</p>
 </div>
 <footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-24"> · Stand: 24.11.2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Impressum</a><a href="https://apps.rutoso.de/datenschutz.html">Datenschutz</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Nutzungsbedingungen</a></footer>
+<script>window.TEXTE={
+"en": {
+"Sonnensystem jetzt · RuToSo": "Solar system now · RuToSo",
+"Sonnensystem jetzt": "Solar system now",
+"Die Planeten an ihrer echten Position – live berechnet.": "The planets in their real positions – calculated live.",
+"intro": "Where are the eight planets at this very moment? The positions are calculated right in your browser from their orbital data. You can also jump through time, to any date between 1800 and 2050.",
+"Draufsicht auf das Sonnensystem mit den aktuellen Positionen der Planeten": "Top view of the solar system with the current positions of the planets",
+"−1 Jahr": "−1 year",
+"−30 Tage": "−30 days",
+"▶ Abspielen": "▶ Play",
+"❚❚ Anhalten": "❚❚ Pause",
+"+30 Tage": "+30 days",
+"+1 Jahr": "+1 year",
+"Jetzt": "Now",
+"Datum:": "Date:",
+"Planet": "Planet",
+"Abstand zur Sonne": "Distance from the Sun",
+"Abstand zur Erde": "Distance from Earth",
+"Licht von der Erde": "Light from Earth",
+"hinweis": "View from above onto the plane of Earth’s orbit; to the right is the direction of the vernal equinox. So that all eight planets fit on the picture, distances are compressed (square-root scale), but the directions are correct. Based on the simplified orbital elements from NASA/JPL (E. M. Standish), valid from 1800 to 2050. Good enough for observing, not quite for spaceflight. No guarantee of accuracy.",
+"Richtung Frühlingspunkt →": "Towards vernal equinox →",
+"Mio. km": "million km",
+"Merkur": "Mercury",
+"Venus": "Venus",
+"Erde": "Earth",
+"Mars": "Mars",
+"Jupiter": "Jupiter",
+"Saturn": "Saturn",
+"Uranus": "Uranus",
+"Neptun": "Neptune"
+},
+"sv": {
+"Sonnensystem jetzt · RuToSo": "Solsystemet nu · RuToSo",
+"Sonnensystem jetzt": "Solsystemet nu",
+"Die Planeten an ihrer echten Position – live berechnet.": "Planeterna på sin verkliga plats – beräknat live.",
+"intro": "Var står de åtta planeterna just nu? Positionerna beräknas direkt i din webbläsare utifrån banornas data. Du kan också hoppa i tiden, till valfritt datum mellan 1800 och 2050.",
+"Draufsicht auf das Sonnensystem mit den aktuellen Positionen der Planeten": "Solsystemet ovanifrån med planeternas aktuella positioner",
+"−1 Jahr": "−1 år",
+"−30 Tage": "−30 dagar",
+"▶ Abspielen": "▶ Spela upp",
+"❚❚ Anhalten": "❚❚ Pausa",
+"+30 Tage": "+30 dagar",
+"+1 Jahr": "+1 år",
+"Jetzt": "Nu",
+"Datum:": "Datum:",
+"Planet": "Planet",
+"Abstand zur Sonne": "Avstånd till solen",
+"Abstand zur Erde": "Avstånd till jorden",
+"Licht von der Erde": "Ljus från jorden",
+"hinweis": "Sett ovanifrån mot jordbanans plan; åt höger pekar riktningen mot vårdagjämningspunkten. För att alla åtta planeter ska få plats är avstånden komprimerade (rotskala), men riktningarna stämmer. Bygger på NASA/JPL:s förenklade banelement (E. M. Standish), giltiga 1800–2050. Det räcker gott för att observera, men knappast för rymdfart. Uppgifterna lämnas utan garanti.",
+"Richtung Frühlingspunkt →": "Mot vårdagjämningspunkten →",
+"Mio. km": "milj. km",
+"Merkur": "Merkurius",
+"Venus": "Venus",
+"Erde": "Jorden",
+"Mars": "Mars",
+"Jupiter": "Jupiter",
+"Saturn": "Saturnus",
+"Uranus": "Uranus",
+"Neptun": "Neptunus"
+}
+};</script>
+<script src="/entdecken/sprache.js"></script>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script>
 <script>document.querySelectorAll('.mail').forEach(function(e){var a=e.dataset.u+'@'+e.dataset.d;e.textContent=a;if(e.tagName==='A')e.href='mailto:'+a})</script>
 <script>(function(){var j=new Date().getFullYear();document.querySelectorAll('.jahr').forEach(function(e){e.textContent=j});document.querySelectorAll('.stand').forEach(function(e){if(Date.now()-new Date(e.dataset.datum)>60*864e5)e.hidden=true})})()</script>
@@ -145,7 +208,7 @@ tr.erde td{font-weight:600}
       cx.strokeStyle=d.p.n==='Erde'?'rgba(76,155,232,.55)':'rgba(255,255,255,.14)';cx.lineWidth=d.p.n==='Erde'?1.6:1;cx.stroke();
     });
     // Richtung Frühlingspunkt
-    cx.fillStyle='rgba(255,255,255,.4)';cx.font='15px system-ui,sans-serif';cx.textAlign='right';cx.fillText('Richtung Frühlingspunkt →',S-14,S-16);
+    cx.fillStyle='rgba(255,255,255,.4)';cx.font='15px system-ui,sans-serif';cx.textAlign='right';cx.fillText(t('Richtung Frühlingspunkt →'),S-14,S-16);
     // Sonne
     var gl=cx.createRadialGradient(MITTE,MITTE,0,MITTE,MITTE,34);gl.addColorStop(0,'rgba(245,195,48,.9)');gl.addColorStop(1,'rgba(245,195,48,0)');
     cx.fillStyle=gl;cx.beginPath();cx.arc(MITTE,MITTE,34,0,7);cx.fill();
@@ -156,7 +219,7 @@ tr.erde td{font-weight:600}
       var b=bild(d.pos.x,d.pos.y);
       if(d.p.ring){cx.strokeStyle='rgba(230,209,154,.8)';cx.lineWidth=1.5;cx.beginPath();cx.ellipse(b[0],b[1],d.p.g*2,d.p.g*.8,-.4,0,7);cx.stroke()}
       cx.fillStyle=d.p.f;cx.beginPath();cx.arc(b[0],b[1],d.p.g,0,7);cx.fill();
-      var w=cx.measureText(d.p.n).width,o=d.p.g+5,versuche=[[o,-o],[o,o+12],[-o-w,-o],[-o-w,o+12],[o,4],[-o-w,4]];
+      var nm=t(d.p.n),w=cx.measureText(nm).width,o=d.p.g+5,versuche=[[o,-o],[o,o+12],[-o-w,-o],[-o-w,o+12],[o,4],[-o-w,4]];
       for(var v=0;v<versuche.length;v++){
         var x=b[0]+versuche[v][0],y=b[1]+versuche[v][1],r=[x-2,y-15,x+w+2,y+4];
         if(x<6||x+w>S-6||y<18||y>S-6)continue;
@@ -164,11 +227,11 @@ tr.erde td{font-weight:600}
       }
       if(v===versuche.length){x=Math.min(S-6-w,Math.max(6,b[0]+o));y=b[1]-o}
       belegt.push([x-2,y-15,x+w+2,y+4]);
-      cx.fillStyle='rgba(255,255,255,.9)';cx.fillText(d.p.n,x,y);
+      cx.fillStyle='rgba(255,255,255,.9)';cx.fillText(nm,x,y);
     });
   }
 
-  function zahl(x,st){return x.toLocaleString('de-DE',{minimumFractionDigits:st,maximumFractionDigits:st})}
+  function zahl(x,st){return x.toLocaleString(SPRACHE.LOC,{minimumFractionDigits:st,maximumFractionDigits:st})}
   function dauer(sek){
     var h=Math.floor(sek/3600),m=Math.round((sek%3600)/60);if(m===60){h++;m=0}
     return h?h+' h '+m+' min':m+' min';
@@ -178,9 +241,9 @@ tr.erde td{font-weight:600}
     daten.forEach(function(d){
       var q=d.pos, rs=Math.hypot(q.x,q.y,q.z), re=Math.hypot(q.x-erde.x,q.y-erde.y,q.z-erde.z);
       var ist=d.p.n==='Erde';
-      zeilen+='<tr'+(ist?' class="erde"':'')+'><td><span class="punkt" style="background:'+d.p.f+'"></span>'+d.p.n+'</td>'+
-        '<td class="zahl">'+zahl(rs*AE_KM/1e6,1)+' Mio. km</td>'+
-        '<td class="zahl">'+(ist?'–':zahl(re*AE_KM/1e6,1)+' Mio. km')+'</td>'+
+      zeilen+='<tr'+(ist?' class="erde"':'')+'><td><span class="punkt" style="background:'+d.p.f+'"></span>'+t(d.p.n)+'</td>'+
+        '<td class="zahl">'+zahl(rs*AE_KM/1e6,1)+' '+t('Mio. km')+'</td>'+
+        '<td class="zahl">'+(ist?'–':zahl(re*AE_KM/1e6,1)+' '+t('Mio. km'))+'</td>'+
         '<td class="zahl">'+(ist?'–':dauer(re*AE_LICHTSEK))+'</td></tr>';
     });
     document.getElementById('tabelle').innerHTML=zeilen;
@@ -194,10 +257,10 @@ tr.erde td{font-weight:600}
   document.getElementById('jetzt').addEventListener('click',function(){live=true;zeit=Date.now();zeige()});
   feld.addEventListener('change',function(){if(!feld.value)return;live=false;zeit=Date.parse(feld.value+'T12:00:00Z');zeige()});
   knopf.addEventListener('click',function(){
-    laeuft=!laeuft;knopf.textContent=laeuft?'❚❚ Anhalten':'▶ Abspielen';
+    laeuft=!laeuft;knopf.textContent=laeuft?t('❚❚ Anhalten'):t('▶ Abspielen');
     if(laeuft){live=false;requestAnimationFrame(schritt)}
   });
-  function schritt(){if(!laeuft)return;zeit+=2*864e5;if(zeit>=MAX){laeuft=false;knopf.textContent='▶ Abspielen'}zeige();requestAnimationFrame(schritt)}
+  function schritt(){if(!laeuft)return;zeit+=2*864e5;if(zeit>=MAX){laeuft=false;knopf.textContent=t('▶ Abspielen')}zeige();requestAnimationFrame(schritt)}
   setInterval(function(){if(live&&!laeuft){zeit=Date.now();zeige()}},60000);
   zeige();
 })();

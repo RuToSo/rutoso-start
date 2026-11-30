@@ -79,9 +79,9 @@ body.reisend{padding-bottom:8rem}
 <header><div class="kopf"><img src="/logo.svg" alt=""><div><h1>Reise mit Lichtgeschwindigkeit</h1><p>Von der Sonne bis zu Voyager 1 – im echten Maßstab.</p></div></div></header>
 <div class="inhalt">
   <a class="zurueck" href="/entdecken/">← Zur Übersicht</a>
-  <p>Licht ist das Schnellste, was es gibt: knapp 300.000 Kilometer pro Sekunde. Trotzdem ist es im Weltall erstaunlich lange unterwegs. Auf dieser Seite gilt ein fester Maßstab:</p>
-  <div class="karte massstab"><strong>1 Pixel = 300.000 km.</strong> Das Licht schafft also ziemlich genau einen Pixel pro Sekunde.</div>
-  <p>Scroll einfach nach unten oder lass dich unten mit Lichtgeschwindigkeit fliegen. Wer es eilig hat, darf hier ausnahmsweise schneller als das Licht reisen.</p>
+  <p data-t="i1">Licht ist das Schnellste, was es gibt: knapp 300.000 Kilometer pro Sekunde. Trotzdem ist es im Weltall erstaunlich lange unterwegs. Auf dieser Seite gilt ein fester Maßstab:</p>
+  <div class="karte massstab" data-t="i2"><strong>1 Pixel = 300.000 km.</strong> Das Licht schafft also ziemlich genau einen Pixel pro Sekunde.</div>
+  <p data-t="i3">Scroll einfach nach unten oder lass dich unten mit Lichtgeschwindigkeit fliegen. Wer es eilig hat, darf hier ausnahmsweise schneller als das Licht reisen.</p>
 </div>
 <div id="reise" aria-label="Maßstabsgetreue Reise von der Sonne nach außen"></div>
 <div id="hud" hidden>
@@ -99,11 +99,118 @@ body.reisend{padding-bottom:8rem}
   </div>
 </div>
 <footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-24"> · Stand: 24.11.2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Impressum</a><a href="https://apps.rutoso.de/datenschutz.html">Datenschutz</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Nutzungsbedingungen</a></footer>
+<script>window.TEXTE={
+"en": {
+"Reise mit Lichtgeschwindigkeit · RuToSo": "Journey at the speed of light · RuToSo",
+"Reise mit Lichtgeschwindigkeit": "Journey at the speed of light",
+"Von der Sonne bis zu Voyager 1 – im echten Maßstab.": "From the Sun to Voyager 1 – at true scale.",
+"i1": "Light is the fastest thing there is: almost 300,000 kilometres per second. Even so, it takes surprisingly long to cross space. This page uses a fixed scale:",
+"i2": "<strong>1 pixel = 300,000 km.<\/strong> So light travels almost exactly one pixel per second.",
+"i3": "Just scroll down, or let yourself be flown at the speed of light below. If you’re in a hurry, you may travel faster than light here – just this once.",
+"Maßstabsgetreue Reise von der Sonne nach außen": "True-scale journey outwards from the Sun",
+"Entfernung zur Sonne": "Distance from the Sun",
+"Licht unterwegs seit": "Light travelling for",
+"Nächstes Ziel": "Next stop",
+"Echte Lichtgeschwindigkeit": "Real speed of light",
+"Anhalten": "Stop",
+"Zurück zur Sonne": "Back to the Sun",
+"⇧ Sonne": "⇧ Sun",
+"Sonne": "Sun",
+"Merkur": "Mercury",
+"Erde": "Earth",
+"Asteroidengürtel": "Asteroid belt",
+"Neptun": "Neptune",
+"Hier startet das Licht. Ab jetzt ist alles maßstabsgetreu – nur die Planeten sind vergrößert, sonst wären sie kleiner als ein Pixel.": "This is where the light starts. From here on everything is to scale – only the planets are enlarged, otherwise they would be smaller than a pixel.",
+"Der kleinste Planet. Ein Jahr dauert hier nur 88 Tage.": "The smallest planet. A year here lasts only 88 days.",
+"Der heißeste Planet, obwohl Merkur näher an der Sonne liegt: Die dichte Atmosphäre hält die Wärme fest.": "The hottest planet, even though Mercury is closer to the Sun: the thick atmosphere traps the heat.",
+"Zuhause. Das Sonnenlicht, das gerade auf dich fällt, war gut 8 Minuten unterwegs.": "Home. The sunlight falling on you right now has been travelling for just over 8 minutes.",
+"Funksignale zu den Mars-Rovern brauchen je nach Stellung der Planeten etwa 3 bis 22 Minuten.": "Radio signals to the Mars rovers take about 3 to 22 minutes, depending on where the planets are.",
+"Anders als im Film liegen die Brocken hier weit auseinander. Raumsonden fliegen einfach hindurch.": "Unlike in the movies, the rocks here are far apart. Space probes simply fly straight through.",
+"Der Riese: schwerer als alle anderen Planeten zusammen.": "The giant: heavier than all the other planets combined.",
+"Seine Ringe sind Hunderttausende Kilometer breit, aber meist nur einige Dutzend Meter dick.": "Its rings are hundreds of thousands of kilometres wide, but mostly only a few dozen metres thick.",
+"Liegt auf der Seite: Seine Achse ist um rund 98 Grad gekippt.": "Lies on its side: its axis is tilted by about 98 degrees.",
+"Der äußerste Planet. Ein Neptunjahr dauert fast 165 Erdjahre.": "The outermost planet. A year on Neptune lasts almost 165 Earth years.",
+"Seit 2006 offiziell ein Zwergplanet. Sonnenlicht braucht bis hierher rund fünfeinhalb Stunden.": "Officially a dwarf planet since 2006. Sunlight takes about five and a half hours to get here.",
+"Hier endet die Blase des Sonnenwinds. Voyager 1 hat diese Grenze 2012 als erstes von Menschen gebautes Objekt überquert.": "This is where the bubble of the solar wind ends. In 2012 Voyager 1 became the first human-made object to cross this boundary.",
+"Die 1977 gestartete Sonde ist seit dem 18. November 2026 einen ganzen Lichttag von der Erde entfernt. Ein Funkbefehl ist jetzt 24 Stunden unterwegs – und die Antwort noch einmal so lange.": "Launched in 1977, the probe has been a full light-day away from Earth since 18 November 2026. A radio command now takes 24 hours to arrive – and the reply just as long again.",
+"Ab hier wird es ruhig. Sehr ruhig.": "From here on it gets quiet. Very quiet.",
+"Kleiner Tipp: Unten kannst du schneller als das Licht fliegen. Das darf man nur hier.": "Little tip: down below you can fly faster than light. That’s only allowed here.",
+"Hier ist: nichts.": "Here is: nothing.",
+"Immer noch nichts. Der Weltraum nimmt seinen Namen ernst.": "Still nothing. Space takes its name seriously.",
+"Kurze Pause gefällig? Das Licht macht keine.": "Fancy a short break? Light doesn’t take one.",
+"Von hier aus ist die Sonne nur noch ein sehr heller Stern.": "From here, the Sun is just a very bright star.",
+"Halbzeit bis Voyager. Ungefähr.": "Halfway to Voyager. Roughly.",
+"Falls du von Hand scrollst: Respekt.": "If you’re scrolling by hand: respect.",
+"Gleich geschafft. Also, kosmisch gesehen.": "Almost there. Cosmically speaking, that is.",
+"ende": "<b>End of the journey – for now.<\/b><br>The nearest star, Proxima Centauri, is 4.2 light years away. At this scale the page would need to be about 134 million pixels long, and at the speed of light it would take you just over four years to get there.",
+"Mio. km": "million km",
+"Mrd. km": "billion km",
+"Licht": "Light",
+"Startpunkt": "Starting point",
+"Nächstes Ziel: {n}": "Next stop: {n}",
+"in {d} Licht": "in {d} of light",
+"Proxima Centauri, in 4,2 Jahren": "Proxima Centauri, in 4.2 years"
+},
+"sv": {
+"Reise mit Lichtgeschwindigkeit · RuToSo": "Resa med ljusets hastighet · RuToSo",
+"Reise mit Lichtgeschwindigkeit": "Resa med ljusets hastighet",
+"Von der Sonne bis zu Voyager 1 – im echten Maßstab.": "Från solen till Voyager 1 – i verklig skala.",
+"i1": "Ljuset är det snabbaste som finns: nästan 300 000 kilometer per sekund. Ändå tar det förvånansvärt lång tid genom rymden. På den här sidan gäller en fast skala:",
+"i2": "<strong>1 pixel = 300 000 km.<\/strong> Ljuset hinner alltså nästan exakt en pixel per sekund.",
+"i3": "Scrolla bara nedåt, eller låt dig flygas med ljusets hastighet längre ner. Har du bråttom får du här undantagsvis resa snabbare än ljuset.",
+"Maßstabsgetreue Reise von der Sonne nach außen": "Skalenlig resa utåt från solen",
+"Entfernung zur Sonne": "Avstånd till solen",
+"Licht unterwegs seit": "Ljuset har färdats i",
+"Nächstes Ziel": "Nästa mål",
+"Echte Lichtgeschwindigkeit": "Verklig ljushastighet",
+"Anhalten": "Stanna",
+"Zurück zur Sonne": "Tillbaka till solen",
+"⇧ Sonne": "⇧ Solen",
+"Sonne": "Solen",
+"Merkur": "Merkurius",
+"Erde": "Jorden",
+"Asteroidengürtel": "Asteroidbältet",
+"Saturn": "Saturnus",
+"Neptun": "Neptunus",
+"Hier startet das Licht. Ab jetzt ist alles maßstabsgetreu – nur die Planeten sind vergrößert, sonst wären sie kleiner als ein Pixel.": "Här startar ljuset. Härifrån är allt skalenligt – bara planeterna är förstorade, annars skulle de vara mindre än en pixel.",
+"Der kleinste Planet. Ein Jahr dauert hier nur 88 Tage.": "Den minsta planeten. Ett år varar här bara 88 dagar.",
+"Der heißeste Planet, obwohl Merkur näher an der Sonne liegt: Die dichte Atmosphäre hält die Wärme fest.": "Den hetaste planeten, fast Merkurius ligger närmare solen: den täta atmosfären håller kvar värmen.",
+"Zuhause. Das Sonnenlicht, das gerade auf dich fällt, war gut 8 Minuten unterwegs.": "Hemma. Solljuset som faller på dig just nu har färdats i drygt 8 minuter.",
+"Funksignale zu den Mars-Rovern brauchen je nach Stellung der Planeten etwa 3 bis 22 Minuten.": "Radiosignaler till Mars-rovrarna tar ungefär 3 till 22 minuter, beroende på hur planeterna står.",
+"Anders als im Film liegen die Brocken hier weit auseinander. Raumsonden fliegen einfach hindurch.": "Till skillnad från på film ligger stenarna här långt ifrån varandra. Rymdsonder flyger helt enkelt igenom.",
+"Der Riese: schwerer als alle anderen Planeten zusammen.": "Jätten: tyngre än alla andra planeter tillsammans.",
+"Seine Ringe sind Hunderttausende Kilometer breit, aber meist nur einige Dutzend Meter dick.": "Dess ringar är hundratusentals kilometer breda men oftast bara några tiotal meter tjocka.",
+"Liegt auf der Seite: Seine Achse ist um rund 98 Grad gekippt.": "Ligger på sidan: dess axel lutar ungefär 98 grader.",
+"Der äußerste Planet. Ein Neptunjahr dauert fast 165 Erdjahre.": "Den yttersta planeten. Ett år på Neptunus varar nästan 165 jordår.",
+"Seit 2006 offiziell ein Zwergplanet. Sonnenlicht braucht bis hierher rund fünfeinhalb Stunden.": "Officiellt en dvärgplanet sedan 2006. Solljuset behöver ungefär fem och en halv timme hit.",
+"Hier endet die Blase des Sonnenwinds. Voyager 1 hat diese Grenze 2012 als erstes von Menschen gebautes Objekt überquert.": "Här slutar solvindens bubbla. Voyager 1 passerade gränsen 2012 som det första föremål som byggts av människor.",
+"Die 1977 gestartete Sonde ist seit dem 18. November 2026 einen ganzen Lichttag von der Erde entfernt. Ein Funkbefehl ist jetzt 24 Stunden unterwegs – und die Antwort noch einmal so lange.": "Sonden, som sköts upp 1977, är sedan den 18 november 2026 ett helt ljusdygn från jorden. Ett radiokommando tar nu 24 timmar – och svaret lika lång tid till.",
+"Ab hier wird es ruhig. Sehr ruhig.": "Härifrån blir det lugnt. Mycket lugnt.",
+"Kleiner Tipp: Unten kannst du schneller als das Licht fliegen. Das darf man nur hier.": "Litet tips: längre ner kan du flyga snabbare än ljuset. Det får man bara här.",
+"Hier ist: nichts.": "Här finns: ingenting.",
+"Immer noch nichts. Der Weltraum nimmt seinen Namen ernst.": "Fortfarande ingenting. Rymden tar sitt namn på allvar.",
+"Kurze Pause gefällig? Das Licht macht keine.": "Sugen på en paus? Ljuset tar ingen.",
+"Von hier aus ist die Sonne nur noch ein sehr heller Stern.": "Härifrån är solen bara en mycket ljus stjärna.",
+"Halbzeit bis Voyager. Ungefähr.": "Halvvägs till Voyager. Ungefär.",
+"Falls du von Hand scrollst: Respekt.": "Om du scrollar för hand: respekt.",
+"Gleich geschafft. Also, kosmisch gesehen.": "Snart framme. Kosmiskt sett, alltså.",
+"ende": "<b>Resans slut – för den här gången.<\/b><br>Närmaste stjärna, Proxima Centauri, ligger 4,2 ljusår bort. I den här skalan skulle sidan behöva vara ungefär 134 miljoner pixlar lång, och med ljusets hastighet skulle du behöva drygt fyra år dit.",
+"Mio. km": "milj. km",
+"Mrd. km": "mdr km",
+"Licht": "Ljus",
+"Startpunkt": "Startpunkt",
+"Nächstes Ziel: {n}": "Nästa mål: {n}",
+"in {d} Licht": "om {d} ljus",
+"Proxima Centauri, in 4,2 Jahren": "Proxima Centauri, om 4,2 år"
+}
+};</script>
+<script src="/entdecken/sprache.js"></script>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script>
 <script>document.querySelectorAll('.mail').forEach(function(e){var a=e.dataset.u+'@'+e.dataset.d;e.textContent=a;if(e.tagName==='A')e.href='mailto:'+a})</script>
 <script>(function(){var j=new Date().getFullYear();document.querySelectorAll('.jahr').forEach(function(e){e.textContent=j});document.querySelectorAll('.stand').forEach(function(e){if(Date.now()-new Date(e.dataset.datum)>60*864e5)e.hidden=true})})()</script>
 <script>
 (function(){
+  var T=window.t;
   var KM_PRO_PX=300000, C=299792.458, START=220;
   var orte=[
     {n:'Sonne', km:0, g:46, f:'#F5C330', t:'Hier startet das Licht. Ab jetzt ist alles maßstabsgetreu – nur die Planeten sind vergrößert, sonst wären sie kleiner als ein Pixel.'},
@@ -124,8 +231,8 @@ body.reisend{padding-bottom:8rem}
 
   var reise=document.getElementById('reise');
   function px(km){return START+km/KM_PRO_PX}
-  function zahl(x,st){return x.toLocaleString('de-DE',{maximumFractionDigits:st||0})}
-  function strecke(km){return km<1e6?zahl(km)+' km':km<1e9?zahl(km/1e6,1)+' Mio. km':zahl(km/1e9,2)+' Mrd. km'}
+  function zahl(x,st){return x.toLocaleString(SPRACHE.LOC,{maximumFractionDigits:st||0})}
+  function strecke(km){return km<1e6?zahl(km)+' km':km<1e9?zahl(km/1e6,1)+' '+T('Mio. km'):zahl(km/1e9,2)+' '+T('Mrd. km')}
   function dauer(s){
     s=Math.round(s);var h=Math.floor(s/3600),m=Math.floor(s%3600/60),sek=s%60;
     return (h?h+' h ':'')+(h||m?m+' min ':'')+sek+' s';
@@ -144,14 +251,14 @@ body.reisend{padding-bottom:8rem}
     }
     var t=document.createElement('div');t.className='text';
     t.innerHTML='<h3></h3><div class="daten"></div><p></p>';
-    t.querySelector('h3').textContent=o.n;
-    t.querySelector('.daten').textContent=o.km?strecke(o.km)+' · Licht: '+dauer(o.km/C):'Startpunkt';
-    t.querySelector('p').textContent=o.t;
+    t.querySelector('h3').textContent=T(o.n);
+    t.querySelector('.daten').textContent=o.km?strecke(o.km)+' · '+T('Licht')+': '+dauer(o.km/C):T('Startpunkt');
+    t.querySelector('p').textContent=T(o.t);
     d.appendChild(t);reise.appendChild(d);
   });
-  leere.forEach(function(l){var d=document.createElement('div');d.className='leere';d.style.top=l[0]+'px';d.textContent=l[1];reise.appendChild(d)});
+  leere.forEach(function(l){var d=document.createElement('div');d.className='leere';d.style.top=l[0]+'px';d.textContent=T(l[1]);reise.appendChild(d)});
   var ende=document.createElement('div');ende.className='leere';ende.style.top=(px(25.9e9)+500)+'px';ende.style.fontStyle='normal';
-  ende.innerHTML='<p style="color:#E8EEF4;font-size:1.1rem;max-width:32rem;margin:0 auto"><b>Ende der Reise – fürs Erste.</b><br>Der nächste Stern, Proxima Centauri, ist 4,2 Lichtjahre entfernt. In diesem Maßstab wäre diese Seite dafür rund 134 Millionen Pixel lang, und mit Lichtgeschwindigkeit bräuchtest du gut vier Jahre bis dorthin.</p>';
+  ende.innerHTML='<p style="color:#E8EEF4;font-size:1.1rem;max-width:32rem;margin:0 auto">'+(SPRACHE.L!=='de'?T('ende'):'<b>Ende der Reise – fürs Erste.</b><br>Der nächste Stern, Proxima Centauri, ist 4,2 Lichtjahre entfernt. In diesem Maßstab wäre diese Seite dafür rund 134 Millionen Pixel lang, und mit Lichtgeschwindigkeit bräuchtest du gut vier Jahre bis dorthin.')+'</p>';
   reise.appendChild(ende);
   reise.style.height=(px(25.9e9)+900)+'px';
   var linie=document.createElement('div');linie.className='linie';linie.hidden=true;document.body.appendChild(linie);
@@ -165,8 +272,8 @@ body.reisend{padding-bottom:8rem}
     var km=kmJetzt();
     weg.textContent=strecke(km);zeit.textContent=dauer(km/C);
     var n=orte.filter(function(o){return o.km>km+KM_PRO_PX*2})[0];
-    if(n){zielname.textContent='Nächstes Ziel: '+n.n;ziel.textContent='in '+dauer((n.km-km)/C)+' Licht'}
-    else{zielname.textContent='Nächstes Ziel';ziel.textContent='Proxima Centauri, in 4,2 Jahren'}
+    if(n){zielname.textContent=T('Nächstes Ziel: {n}',{n:T(n.n)});ziel.textContent=T('in {d} Licht',{d:dauer((n.km-km)/C)})}
+    else{zielname.textContent=T('Nächstes Ziel');ziel.textContent=T('Proxima Centauri, in 4,2 Jahren')}
   }
   addEventListener('scroll',anzeigen,{passive:true});addEventListener('resize',anzeigen);anzeigen();
 
