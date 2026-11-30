@@ -72,10 +72,13 @@ header{position:relative}
   <a class="zurueck" href="/sv/">← Till startsidan</a>
   <p>Här skriver jag vad som ändras på rutoso.de och i mina projekt. Du kan också följa listan som <a href="/feed.xml">RSS-flöde</a> (på tyska).</p>
   <!-- Neuer Eintrag: einfach oben eine neue <article>-Zeile ergänzen -->
+  <article class="eintrag"><time datetime="2026-11-30">30 nov 2026</time><p>Sidorna under <a href="/entdecken/">Upptäck</a> (på tyska) fungerar nu även utan internet, när rutoso.de har öppnats en gång. Dessutom laddar appöversikten på <a href="https://apps.rutoso.de">apps.rutoso.de</a> snabbare och mer tillförlitligt.</p></article>
+  <article class="eintrag"><time datetime="2026-11-25">25 nov 2026</time><p>Ny app: <strong>Tidkoll</strong> registrerar arbetstid direkt i mobilen, även i efterhand för hand. Finns i RuToSo-AppStore och på <a href="https://apps.rutoso.de">apps.rutoso.de</a> (på tyska).</p></article>
+  <article class="eintrag"><time datetime="2026-11-24">24 nov 2026</time><p>Nytt: <a href="/entdecken/">Upptäck</a> (på tyska) med små projekt direkt i webbläsaren – planeterna live, månfasen, en resa med ljusets hastighet, en lösenordsgenerator och tre små spel.</p></article>
   <article class="eintrag"><time datetime="2026-11-17">17 nov 2026</time><p>rutoso.de har fått en nyhetssida och finns nu även på engelska och svenska.</p></article>
   <p style="margin-top:1.5rem">Nyheter om de enskilda apparna finns i AppStore på <a href="https://apps.rutoso.de/neu.html">apps.rutoso.de</a> (på tyska).</p>
 </div>
-<footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-18"> · Uppdaterad: 18 nov 2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Impressum</a><a href="https://apps.rutoso.de/datenschutz.html">Dataskydd</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Villkor</a><span>(juridiska texter på tyska)</span></footer>
+<footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-11-30"> · Uppdaterad: 30 nov 2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Impressum</a><a href="https://apps.rutoso.de/datenschutz.html">Dataskydd</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Villkor</a><span>(juridiska texter på tyska)</span></footer>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script>
 <script>document.querySelectorAll('.mail').forEach(function(e){var a=e.dataset.u+'@'+e.dataset.d;e.textContent=a;if(e.tagName==='A')e.href='mailto:'+a})</script>
 <script>(function(){var j=new Date().getFullYear();document.querySelectorAll('.jahr').forEach(function(e){e.textContent=j});document.querySelectorAll('.stand').forEach(function(e){if(Date.now()-new Date(e.dataset.datum)>60*864e5)e.hidden=true})})()</script>
