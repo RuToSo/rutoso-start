@@ -1,0 +1,49 @@
+# Aktualisiert die Zahlen für den Jahresrückblick (rueckblick/2026/daten.json).
+# Läuft im Dezember jede Nacht, am 1. Januar ein letztes Mal, und bei Änderungen an den Neuigkeiten.
+name: Jahresrückblick aktualisieren
+
+on:
+  schedule:
+    - cron: '17 2 * 12 *'
+    - cron: '17 2 1 1 *'
+  push:
+    branches: [main]
+    paths: ['neues.html', 'en/news.html', 'sv/nyheter.html', 'entdecken/**', '.github/rueckblick.py']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rueckblick
+  cancel-in-progress: false
+
+jobs:
+  rueckblick:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: App-Repo holen (öffentlich, nur zum Lesen)
+        run: git clone --filter=blob:none --quiet https://github.com/RuToSo/rutoso.github.io.git ../apps-repo
+
+      - name: Zahlen sammeln
+        env:
+          JAHR: '2026'
+        run: python3 .github/rueckblick.py
+
+      - name: Speichern, falls sich etwas geändert hat
+        run: |
+          git add rueckblick
+          if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Jahresrückblick aktualisiert"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1

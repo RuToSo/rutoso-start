@@ -1,0 +1,117 @@
+{
+ "jahr": 2026,
+ "stand": "2026-12-01",
+ "versionen": [
+  {
+   "app": "AppStore",
+   "v": "2.0.0",
+   "d": "2026-11-15"
+  },
+  {
+   "app": "AppStore",
+   "v": "2.1.0",
+   "d": "2026-11-16"
+  },
+  {
+   "app": "AppStore",
+   "v": "2.1.1",
+   "d": "2026-11-17"
+  },
+  {
+   "app": "Norrsken",
+   "v": "1.0.0",
+   "d": "2026-11-17"
+  },
+  {
+   "app": "Tidkoll",
+   "v": "1.0.0",
+   "d": "2026-11-25"
+  }
+ ],
+ "neue_apps": [
+  "Norrsken",
+  "Tidkoll"
+ ],
+ "entdecken": 10,
+ "aenderungen": 76,
+ "neuigkeiten": {
+  "de": [
+   {
+    "d": "2026-11-17",
+    "t": "rutoso.de hat eine Seite für Neuigkeiten bekommen und ist jetzt auch auf Englisch und Schwedisch zu lesen."
+   },
+   {
+    "d": "2026-11-24",
+    "t": "Neu: <a href=\"/entdecken/\">Entdecken</a> mit kleinen Projekten direkt im Browser – Planeten live, Mondphase, eine Reise mit Lichtgeschwindigkeit, ein Passwort-Generator und drei kleine Spiele."
+   },
+   {
+    "d": "2026-11-25",
+    "t": "Neue App: <strong>Tidkoll</strong> erfasst Arbeitszeiten direkt auf dem Handy, auch nachträglich von Hand. Zu finden im RuToSo-AppStore und auf <a href=\"https://apps.rutoso.de\">apps.rutoso.de</a>."
+   },
+   {
+    "d": "2026-11-30",
+    "t": "Die Seiten unter <a href=\"/entdecken/\">Entdecken</a> funktionieren jetzt auch ohne Internet, sobald rutoso.de einmal geöffnet war. Außerdem lädt die App-Übersicht auf <a href=\"https://apps.rutoso.de\">apps.rutoso.de</a> schneller und zuverlässiger."
+   },
+   {
+    "d": "2026-11-30",
+    "t": "<a href=\"/entdecken/\">Entdecken</a> gibt es jetzt auch auf Englisch und Schwedisch. Außerdem zeigt jede App auf <a href=\"https://apps.rutoso.de\">apps.rutoso.de</a> ihre Prüfsumme und den Fingerabdruck ihrer Signatur, damit du prüfen kannst, ob die Datei echt ist."
+   },
+   {
+    "d": "2026-11-30",
+    "t": "Ab morgen öffnet sich jeden Tag ein Türchen im <a href=\"/Adventskalender/\">Adventskalender</a>. Neu unter <a href=\"/entdecken/\">Entdecken</a>: eine Weltuhr mit Tag-Nacht-Grenze, eine Lebensuhr und ein Tipptrainer. Unter „Über mich“ steht jetzt, wie RuToSo gewachsen ist."
+   }
+  ],
+  "en": [
+   {
+    "d": "2026-11-17",
+    "t": "rutoso.de now has a news page and can also be read in English and Swedish."
+   },
+   {
+    "d": "2026-11-24",
+    "t": "New: <a href=\"/entdecken/?lang=en\">Discover</a> with small projects that run right in the browser – live planets, the moon phase, a journey at the speed of light, a password generator and three small games."
+   },
+   {
+    "d": "2026-11-25",
+    "t": "New app: <strong>Tidkoll</strong> records working hours right on your phone, including manual entries afterwards. Available in the RuToSo AppStore and on <a href=\"https://apps.rutoso.de\">apps.rutoso.de</a> (in German)."
+   },
+   {
+    "d": "2026-11-30",
+    "t": "The pages under <a href=\"/entdecken/?lang=en\">Discover</a> now also work offline once rutoso.de has been opened. The app overview on <a href=\"https://apps.rutoso.de\">apps.rutoso.de</a> also loads faster and more reliably."
+   },
+   {
+    "d": "2026-11-30",
+    "t": "<a href=\"/entdecken/?lang=en\">Discover</a> is now also available in English and Swedish. In addition, every app on <a href=\"https://apps.rutoso.de\">apps.rutoso.de</a> now shows its checksum and the fingerprint of its signature, so you can check that the file is genuine."
+   },
+   {
+    "d": "2026-11-30",
+    "t": "From tomorrow a new door opens every day in the <a href=\"/en/advent-calendar/\">Advent calendar</a>. New under <a href=\"/entdecken/?lang=en\">Discover</a>: a world clock with a day-night line, a life clock and a typing trainer. “About me” now shows how RuToSo has grown."
+   }
+  ],
+  "sv": [
+   {
+    "d": "2026-11-17",
+    "t": "rutoso.de har fått en nyhetssida och finns nu även på engelska och svenska."
+   },
+   {
+    "d": "2026-11-24",
+    "t": "Nytt: <a href=\"/entdecken/?lang=sv\">Upptäck</a> med små projekt direkt i webbläsaren – planeterna live, månfasen, en resa med ljusets hastighet, en lösenordsgenerator och tre små spel."
+   },
+   {
+    "d": "2026-11-25",
+    "t": "Ny app: <strong>Tidkoll</strong> registrerar arbetstid direkt i mobilen, även i efterhand för hand. Finns i RuToSo-AppStore och på <a href=\"https://apps.rutoso.de\">apps.rutoso.de</a> (på tyska)."
+   },
+   {
+    "d": "2026-11-30",
+    "t": "Sidorna under <a href=\"/entdecken/?lang=sv\">Upptäck</a> fungerar nu även utan internet, när rutoso.de har öppnats en gång. Dessutom laddar appöversikten på <a href=\"https://apps.rutoso.de\">apps.rutoso.de</a> snabbare och mer tillförlitligt."
+   },
+   {
+    "d": "2026-11-30",
+    "t": "<a href=\"/entdecken/?lang=sv\">Upptäck</a> finns nu även på engelska och svenska. Dessutom visar varje app på <a href=\"https://apps.rutoso.de\">apps.rutoso.de</a> sin kontrollsumma och fingeravtrycket för sin signatur, så att du kan kontrollera att filen är äkta."
+   },
+   {
+    "d": "2026-11-30",
+    "t": "Från och med i morgon öppnas en ny lucka varje dag i <a href=\"/sv/adventskalender/\">adventskalendern</a>. Nytt under <a href=\"/entdecken/?lang=sv\">Upptäck</a>: en världsklocka med dag- och nattgräns, en livsklocka och skrivträning. Under ”Om mig” står nu hur RuToSo har vuxit."
+   }
+  ]
+ }
+}

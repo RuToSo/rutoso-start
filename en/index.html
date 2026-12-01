@@ -65,11 +65,13 @@ header{position:relative}
   <a class="kachel" href="/en/news.html"><h2>News</h2><p>What has happened recently on rutoso.de and in my projects.</p><span>Read the news →</span></a>
   <a class="kachel" href="/en/about.html"><h2>About me</h2><p>Who is behind RuToSo and what I&#x27;m building.</p><span>Read more →</span></a>
   <a class="kachel" href="/entdecken/?lang=en"><h2>Discover</h2><p>Live planets, moon phases, a journey at the speed of light and more – right in your browser.</p><span>Let's go →</span></a>
+  <a class="kachel" id="rueckblick" href="/rueckblick/2026/?lang=en" hidden><h2>Year in review 2026</h2><p>What happened at RuToSo in 2026: apps, versions and all the news.</p><span>To the review →</span></a>
+  <a class="kachel" id="silvester" href="/entdecken/weltuhr.html?lang=en" hidden><h2>New Year countdown</h2><p>Where in the world has the new year already begun – and how long until it starts for you?</p><span>To the countdown →</span></a>
   <a class="kachel" id="advent" href="/en/advent-calendar/" hidden><h2>Advent calendar</h2><p>A new door every day in December, with tricky riddles and amazing facts.</p><span>Open a door →</span></a>
   <a class="kachel" id="installieren" href="#" hidden data-ios="On iPhone or iPad: tap “Share” and then “Add to Home Screen”."><h2>Install as an app</h2><p>Put rutoso.de on your home screen with one tap, with its own icon.</p><span>Install now →</span></a>
 </main>
 <footer><span>© <span class="jahr">2026</span> RuToSo<span class="stand" data-datum="2026-12-01"> · Updated: 1 Dec 2026</span></span><a class="mail" data-u="kontakt" data-d="rutoso.de">kontakt [at] rutoso.de</a><a href="https://apps.rutoso.de/impressum.html">Legal notice</a><a href="https://apps.rutoso.de/datenschutz.html">Privacy</a><a href="https://apps.rutoso.de/nutzungsbedingungen.html">Terms</a><span>(legal texts in German)</span></footer>
-<script>(function(){var d=new Date(),m=d.getMonth(),t=d.getDate();if(m===11||(m===0&&t<=6))document.getElementById('advent').hidden=false})()</script>
+<script>(function(){var d=new Date(),m=d.getMonth(),t=d.getDate();if(m===11||(m===0&&t<=6))document.getElementById('advent').hidden=false;if((m===11&&t===31)||(m===0&&t===1))document.getElementById('silvester').hidden=false;var j=d.getFullYear();if((j===2026&&m===11&&t>=27)||(j===2027&&m===0))document.getElementById('rueckblick').hidden=false})()</script>
 <script>if('serviceWorker' in navigator){navigator.serviceWorker.register('/sw.js')}</script>
 <script>
 (function(){
