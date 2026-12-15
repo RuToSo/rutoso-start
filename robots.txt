@@ -1,2 +1,11 @@
+# rutoso.de soll nicht in Suchmaschinen erscheinen.
+# HTML-Seiten bleiben erreichbar, damit Suchmaschinen das „noindex“ darin lesen können.
+# Dateien ohne eigenes „noindex“ (Bilder, Feed, Daten) werden gesperrt.
 User-agent: *
+Disallow: /feed.xml
+Disallow: /*.json$
+Disallow: /*.png$
+Disallow: /*.ico$
+Disallow: /*.svg$
+Disallow: /*.webmanifest$
 Allow: /
